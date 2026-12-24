@@ -48,6 +48,7 @@ research/
   other-countries.en.md  foreign examples: state teams, civic tech, open-source rules, lessons for Serbia
   notes/                 raw material and session logs, dated YYYY-MM-DD-*
 proposal/                the pitch (Serbian master, English translations)
+app/                     prototype app on Neon (neon.ts, npm packages); run neon and npm commands here
 tools/                   generators and checks
 ```
 
