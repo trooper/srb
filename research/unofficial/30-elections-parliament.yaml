@@ -1,0 +1,141 @@
+# Elections and parliament. Schema: research/unofficial/README.md
+order: 30
+as_of: 2026-12-23
+category:
+  sr: Избори и скупштина
+  en: Elections and parliament
+note:
+  sr: Бирачки списак показује образац у ком држава преузима грађански алат касно и у слабијем облику. ЦРТА је у фебруару 2022. тражила проверу бирача по адреси, Истиномер је у децембру 2023. објавио податке за Београд, закон је измењен у новембру 2025, а држава је преглед отворила 15. маја 2026. Државни преглед тражи ЈМБГ и број личне карте, приказује само број по згради и дозвољава пет провера по IP адреси.
+  en: The voter roll shows a pattern in which the state adopts a citizen tool late and in a weaker form. CRTA asked for checks by address in Feb 2022, Istinomer published Belgrade data in Dec 2023, the law changed in Nov 2025 and the state opened its view on 15 May 2026. The state's view needs a JMBG and an ID number, shows counts per building only and allows five checks per IP address.
+
+projects:
+  - id: javni-uvid
+    name:
+      sr: Јавни увид (За или против, Изборни подаци, Учествуј)
+      en: Javni uvid (Za ili protiv, Izborni podaci, Učestvuj)
+    url: https://javni-uvid.github.io/osnova/
+    made_by: {sr: Јавни увид (тим није наведен), en: Javni uvid (team not named)}
+    maker_kind: community
+    kind: platform
+    does:
+      sr: Сваки глас посланика и стенограм од 2012. (zailiprotiv.rs); архива и уједначене провере резултата РИК-а (izbornipodaci.rs, у тестирању); водичи за локално учешће
+      en: Every MP vote and stenogram since 2012 (zailiprotiv.rs); archive and uniform checks of RIK results (izbornipodaci.rs, being tested); guides to local participation
+    relation: watchdog
+    relates_to: [rik-results, ekonsultacije]
+    open_source:
+      repo: https://github.com/javni-uvid
+      license: MIT
+    active: true
+    status:
+      sr: Покренут у новембру 2026; измене 23. децембра 2026.
+      en: Started Nov 2026; changes 23 Dec 2026
+    funding:
+      sr: Наводи се као „независан”; финансијер није наведен
+      en: Describes itself as "independent"; funder not named
+    sources:
+      - https://javni-uvid.github.io/osnova/
+      - https://github.com/javni-uvid
+
+  - id: otvoreni-parlament
+    name:
+      sr: Отворени парламент
+      en: Otvoreni parlament (Open Parliament)
+    url: https://otvoreniparlament.rs
+    made_by: {sr: ЦРТА, en: CRTA}
+    maker_kind: ngo
+    kind: database
+    does:
+      sr: Профили посланика, стенограми, акти и питања посланицима; Народна скупштина је 2017. раскинула меморандум са ЦРТА
+      en: MP profiles, stenograms, acts and questions to MPs; the National Assembly cancelled its memorandum with CRTA in 2017
+    relation: watchdog
+    active: true
+    status:
+      sr: Ради од 2012; архивски снимак 12. јуна 2026.
+      en: Running since 2012; archive snapshot 12 June 2026
+    sources:
+      - https://crta.rs/en/?p=2713
+      - https://web.archive.org/web/20260612212000/https://otvoreniparlament.rs/
+
+  - id: zmai-crta-plus
+    name:
+      sr: ZmAI и CRTA+
+      en: ZmAI / CRTA+
+    url: https://zmai.rs
+    made_by: {sr: ЦРТА, en: CRTA}
+    maker_kind: ngo
+    kind: app
+    does:
+      sr: Четбот за бираче (веб, Telegram) и пријаве неправилности; водич кроз изборе на енглеском и калкулатор мандата (crta.plus)
+      en: Voter Q&A chatbot (web, Telegram) and irregularity reports; English election guide and seat calculator (crta.plus)
+    relation: complements
+    relates_to: [rik-results, voter-roll]
+    active: true
+    status:
+      sr: Посматра гласање 27. децембра 2026.
+      en: Observing the 27 Dec 2026 vote
+    sources:
+      - https://zmai.rs
+      - https://crta.plus
+
+  - id: istinomer-voters-per-address
+    name:
+      sr: База бирача по адресама (Београд)
+      en: Voters per address database (Belgrade)
+    url: https://www.istinomer.rs/baza-podataka-sa-brojem-biraca-po-adresama-izbori-2023/
+    made_by: {sr: Истиномер (ЦРТА), en: Istinomer (CRTA)}
+    maker_kind: media
+    kind: database
+    does:
+      sr: Број уписаних бирача на свакој адреси у Београду, децембар 2023.
+      en: Registered voters at every Belgrade address, Dec 2023
+    relation: precedes
+    relates_to: [voter-roll]
+    open_source: false
+    active: false
+    status:
+      sr: Једнократно, децембар 2023; држава је свој преглед по адреси отворила 15. маја 2026, а ЦРТА оцењује да углавном не испуњава сврху
+      en: One-off, Dec 2023; the state opened its own per-address view on 15 May 2026, which CRTA says largely fails
+    sources:
+      - https://www.istinomer.rs/baza-podataka-sa-brojem-biraca-po-adresama-izbori-2023/
+      - n1info.rs, 28. 12. 2023.
+      - n1info.rs, 19. 5. 2026.
+
+  - id: fisi
+    name:
+      sr: ФИСИ — Фер и слободни избори
+      en: FISI – Fer i slobodni izbori (Free and Fair Elections)
+    url: https://fisi.rs
+    made_by: {sr: Покрет „1 од 5 милиона”, en: The "1 od 5 miliona" movement}
+    maker_kind: movement
+    kind: app
+    does:
+      sr: Android апликација и мапа за пријаве изборних неправилности од стране грађана
+      en: Android app and map for crowd-reported election irregularities
+    relation: watchdog
+    active: unknown
+    status:
+      sr: Покренута у марту 2020; домен одговара, али је празан
+      en: Launched March 2020; the domain answers but is empty
+    confidence: partial
+    sources:
+      - 021.rs, 6. 3. 2020.
+
+  - id: posmatrac-izbora
+    name:
+      sr: Посматрач избора
+      en: Posmatrač izbora (Election Observer)
+    url: https://posmatrac-izbora.rs
+    made_by: {sr: "БУМ и 30 удружења, међу њима Транспарентност Србија", en: "BUM and 30 NGOs, including Transparentnost Srbija"}
+    maker_kind: ngo
+    kind: app
+    does:
+      sr: Android апликација и мапа за пријаве трошкова кампање, које се прослеђују Агенцији за борбу против корупције
+      en: Android app and map for crowd-reported campaign spending, passed to the anti-corruption agency
+    relation: watchdog
+    relates_to: [acas-systems]
+    active: false
+    status:
+      sr: Замрзнута од 2016.
+      en: Frozen since 2016
+    sources:
+      - n1info.rs, 28. 3. 2016.

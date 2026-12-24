@@ -1,0 +1,169 @@
+# Tools built by and for the 2024–2026 student and citizen movement. Schema: research/unofficial/README.md
+order: 20
+as_of: 2026-12-23
+category:
+  sr: Грађански покрет 2024–2026.
+  en: The 2024–2026 citizen movement
+note:
+  sr: Волонтери су током студентских и грађанских протеста направили јавну инфраструктуру која ради — плаћања, регистар притисака, координацију зборова, изборну логистику — и део кода објавили под лиценцом MIT. Ти људи су могући сарадници и кадар нове службе.
+  en: During the student and citizen protests, volunteers built public infrastructure that works — payments, a register of repression, coordination of citizens' assemblies, election logistics — and published some of the code under MIT. These people are potential partners and recruits for the new department.
+
+projects:
+  - id: it-blokada
+    name:
+      sr: ИТ Блокада
+      en: IT Blokada (IT Blockade)
+    url: https://itblokada.org/o-nama
+    made_by: {sr: "ИТ Блокада (удружење, настало као Viber група)", en: IT Blokada (association that began as a Viber group)}
+    maker_kind: ngo
+    kind: community
+    does:
+      sr: Волонтерска ИТ заједница; редари на скуповима; сајт „Плус један” за излазност (plusjedan.rs)
+      en: Volunteer IT community; rally marshals; the "Plus jedan" turnout site (plusjedan.rs)
+    relation: fills-gap
+    active: true
+    status:
+      sr: „Плус један” ради за гласање 27. децембра 2026; јавни репозиторијуми нису пронађени
+      en: Plus jedan live for the 27 Dec 2026 vote; no public repositories found
+    funding:
+      sr: Донације
+      en: Donations
+    sources:
+      - https://itblokada.org/o-nama
+      - https://itblokada.org/projekti
+
+  - id: biracka-mesta
+    name:
+      sr: Бирачка места
+      en: Biračka mesta (Polling Stations)
+    url: https://bm.itblokada.org
+    made_by: {sr: ИТ Блокада, en: IT Blokada}
+    maker_kind: ngo
+    kind: platform
+    does:
+      sr: Мапа и API са адресом, фотографијама и покривеношћу мобилном мрежом за свако бирачко место, за контролоре и посматраче; полази од спискова РИК-а и општина
+      en: Map and API with each polling station's address, photos and mobile coverage, for controllers and observers; built from RIK and municipal lists
+    relation: complements
+    active: true
+    status:
+      sr: Недељна ажурирања; страница од 17. октобра 2026.
+      en: Weekly updates; page dated 17 Oct 2026
+    funding:
+      sr: Донације
+      en: Donations
+    sources:
+      - https://itblokada.org/projekti
+
+  - id: stop-brutalnosti
+    name:
+      sr: СТОП бруталности („За дан после”)
+      en: STOP brutalnosti (Stop Brutality, "Za dan posle")
+    url: https://stopbrutalnosti.com
+    made_by: {sr: ИТ Блокада и Академски пленум, en: IT Blokada and Akademski plenum}
+    maker_kind: movement
+    kind: database
+    does:
+      sr: База случајева насиља, отказа и притисака на наставнике од новембра 2024.
+      en: Database of cases of violence, dismissals and pressure on teachers since Nov 2024
+    relation: watchdog
+    active: true
+    status:
+      sr: Последњи случај унет 4. новембра 2026.
+      en: Latest case 4 Nov 2026
+    sources:
+      - https://stopbrutalnosti.com
+      - https://www.021.rs/novi-sad/vesti/418148
+
+  - id: mreza-solidarnosti
+    name:
+      sr: Мрежа солидарности
+      en: Mreža solidarnosti (Solidarity Network)
+    url: https://mrezasolidarnosti.org
+    made_by: {sr: ИТ Србија (заједница ИТ стручњака), en: IT Srbija (IT professionals' community)}
+    maker_kind: community
+    kind: platform
+    does:
+      sr: Повезује донаторе директно са наставницима у штрајку и жртвама притисака; делегати проверавају примаоце
+      en: Matches donors directly with striking teachers and victims of repression; delegates verify recipients
+    relation: fills-gap
+    open_source:
+      repo: https://github.com/IT-Srbija-Org/solidarityMSP
+      license: MIT
+    active: true
+    status:
+      sr: Умрежено 369 милиона динара и 3,1 милион евра, 7.909 прималаца; измене 18. децембра 2026.
+      en: 369M RSD and €3.1M matched, 7,909 recipients; changes 18 Dec 2026
+    funding:
+      sr: Директне донације грађана
+      en: Peer-to-peer donations
+    sources:
+      - https://mrezasolidarnosti.org
+      - https://github.com/IT-Srbija-Org/solidarityMSP
+      - danas.rs, 24. 2. 2025.
+
+  - id: fond-za-prosvetare
+    name:
+      sr: Фонд за просветаре
+      en: Fond za prosvetare (Teachers' fund)
+    url: https://fondacijaalekkavcic.org/doniraj
+    made_by: {sr: Фондација Алек Кавчић, en: Fondacija Alek Kavčić}
+    maker_kind: ngo
+    kind: programme
+    does:
+      sr: Заједнички фонд донација; утврђене исплате за сваки проверени умањени износ плате
+      en: Pooled donations; fixed payments per verified pay cut
+    relation: fills-gap
+    open_source: false
+    active: unknown
+    status:
+      sr: Прикупљено 76 милиона динара до марта 2025; стање после тога није познато
+      en: 76M RSD raised by March 2025; status since then unknown
+    funding:
+      sr: Донације грађана
+      en: Public donations
+    confidence: partial
+    sources:
+      - https://fondacijaalekkavcic.org/doniraj
+      - n1info.rs, 27. 3. 2025.
+
+  - id: zborapp
+    name:
+      sr: ZborApp
+      en: ZborApp
+    url: https://zborapp.com
+    made_by: {sr: ИТ Србија, en: IT Srbija}
+    maker_kind: community
+    kind: platform
+    does:
+      sr: Мапа и календар зборова грађана (облик учешћа из Закона о локалној самоуправи)
+      en: Map and calendar of citizens' assemblies (zborovi, a form of participation under the local self-government law)
+    relation: fills-gap
+    active: true
+    status:
+      sr: Догађаји заказани за 23. и 24. децембар 2026.
+      en: Events listed for 23–24 Dec 2026
+    sources:
+      - https://zborapp.com
+      - https://itsrbija.org
+
+  - id: javni-sistemi-pod-lupom
+    name:
+      sr: Јавни системи под лупом
+      en: Javni sistemi pod lupom (Public Systems Under the Lens)
+    url: https://it-srbija-org.github.io/it-izazovi
+    made_by: {sr: ИТ Србија, en: IT Srbija}
+    maker_kind: community
+    kind: database
+    does:
+      sr: Хронологија 72 пада система, сајбер напада и пропуста са подацима у јавном ИТ-у, са изворима (РГЗ, Пореска управа, РФЗО, ЕПС и други)
+      en: Sourced timeline of 72 outages, cyberattacks and data failures in public IT (RGZ, Tax Administration, RFZO, EPS and others)
+    relation: watchdog
+    open_source:
+      repo: https://github.com/IT-Srbija-Org/it-izazovi
+      license: MIT
+    active: true
+    status:
+      sr: Покренута 6. децембра 2026; директан доказ за предлог
+      en: Created 6 Dec 2026; direct evidence for the proposal
+    sources:
+      - https://github.com/IT-Srbija-Org/it-izazovi

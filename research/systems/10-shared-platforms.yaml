@@ -1,0 +1,459 @@
+# Tier 1: shared platforms and infrastructure. Schema: research/systems/README.md
+tier: 1
+order: 10
+sector:
+  sr: Заједничке платформе и инфраструктура
+  en: Shared platforms and infrastructure
+
+systems:
+  - id: euprava
+    name:
+      sr: Портал еУправа и мобилна апликација
+      en: eUprava portal + mobile app
+    url: https://euprava.gov.rs
+    owners: [ite]
+    audience: [G2C, G2B]
+    does:
+      sr: Јединствени портал за е-услуге грађанима и привреди; око 3 милиона корисника
+      en: Single portal for citizen and business e-services; about 3 million users
+    built_by:
+      sr: ИТЕ; редизајн UX/UI платформи еУправе и еИД-а урадио 30Hills (2025, 208.000 долара)
+      en: ITE; UX/UI redesign of the eGovernment and eID platforms by 30Hills (2025, $208k)
+    vendors: [30Hills]
+    status:
+      sr: Ограничен рад од 10. децембра; пријава враћена 11. децембра, регистрација 16. децембра
+      en: Restricted from 10 Dec; login back 11 Dec, registration 16 Dec
+    sources:
+      - https://ite.gov.rs/tekst/en/12/euprava-portal.php
+      - ite.gov.rs/extfile/en/1272
+
+  - id: euprava-assistant
+    name:
+      sr: Дигитални асистент еУправе (вештачка интелигенција)
+      en: eUprava AI digital assistant
+    owners: [ite]
+    audience: [G2C]
+    does:
+      sr: Одговара на питања о услугама; заказује термине за личну карту и пасош (од новембра 2026)
+      en: Answers questions about services; books ID-card and passport appointments (from Nov 2026)
+    built_by:
+      sr: ⚠ ИТЕ је у марту 2026. купила лиценце Rasa (Rasa Technologies, Берлин, 436.000 евра); веза са асистентом је претпоставка
+      en: ⚠ ITE bought Rasa licences in Mar 2026 (Rasa Technologies, Berlin, €436k); the link to the assistant is inferred
+    vendors_unconfirmed: [Rasa Technologies]
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://www.serbianmonitor.com/en/egovernment-introduces-ai-assistant-for-id-card-and-passport-appointments/
+      - https://biznis.rs/vesti/srbija/mobilna-aplikacija-euprava-dobila-digitalnog-asistenta-zasnovanog-na-ai/
+      - ite.gov.rs/extfile/en/1520
+
+  - id: ezup
+    name:
+      sr: еЗУП
+      en: eZUP
+    owners: [ite]
+    audience: [G2G]
+    does:
+      sr: Службеници по службеној дужности прибављају податке из других регистара, па грађани не доносе документа
+      en: Officials fetch data from other registers ex officio, so citizens don't bring paper
+    built_by:
+      sr: ИТЕ
+      en: ITE
+    status:
+      sr: Поново у функцији од 14. децембра
+      en: Restored 14 Dec
+    sources:
+      - https://ite.gov.rs/tekst/en/14/ezup.php
+      - https://www.srbija.gov.rs/vest/1014162
+
+  - id: service-bus
+    name:
+      sr: Сервисна магистрала органа
+      en: Government Service Bus (Servisna magistrala organa)
+    owners: [ite]
+    audience: [G2G]
+    does:
+      sr: Законом прописан канал за размену података између регистара
+      en: The legally required channel for data exchange between registers
+    built_by:
+      sr: "⚠ Софтвер за интероперабилност и метарегистар: Comtrade System Integration, 2,49 милиона евра (2022); да је то слој магистрале је претпоставка"
+      en: "⚠ Interoperability software + government meta-registry: Comtrade System Integration, €2.49M (2022); that this is the Service Bus layer is inferred"
+    vendors_unconfirmed: [Comtrade System Integration]
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - ite.gov.rs/extfile/en/770
+
+  - id: eid
+    name:
+      sr: Портал за електронску идентификацију и апликација ConsentID
+      en: eID.gov.rs + ConsentID app
+    url: https://eid.gov.rs
+    owners: [ite]
+    audience: [G2C, G2B]
+    does:
+      sr: Налози за електронску идентификацију, мобилна апликација за двофакторску потврду, потпис и печат у облаку
+      en: eID accounts, mobile two-factor app, cloud signature and e-seal
+    built_by:
+      sr: ИТЕ; редизајн 30Hills
+      en: ITE; redesign by 30Hills
+    vendors: [30Hills]
+    status:
+      sr: Нове регистрације и активација ConsentID обустављене 9–16. децембра
+      en: New registrations and ConsentID activation suspended 9–16 Dec
+    sources:
+      - https://eid.gov.rs
+      - https://biznis.rs/vesti/srbija/ponovo-omogucena-registracija-na-portalu-euprava-i-elektronsko-placanje-taksi/
+
+  - id: digital-wallet
+    name:
+      sr: Дигитални новчаник
+      en: Digital wallet
+    owners: [ite]
+    audience: [G2C]
+    does:
+      sr: Новчаник по узору на ЕУ (прво возачка дозвола и здравствена картица)
+      en: EU-style wallet (driving licence and health card first)
+    built_by:
+      sr: "Само студије у пројекту EDGE: доказ концепта Finiti Solutions, мапа пута EY, правна анализа PR Legal/ITCONS/ECLAW"
+      en: "Studies only, under the EDGE project: proof of concept Finiti Solutions, roadmap EY, legal review PR Legal/ITCONS/ECLAW"
+    vendors: [Finiti Solutions, EY]
+    status:
+      sr: Није покренут; рок до краја 2025. није испоштован; нови закон о електронској идентификацији у плану за 2026.
+      en: Not launched; missed the end-2025 target; a new eID law is planned for 2026
+    sources:
+      - https://vreme.com/ekonomija/kada-u-srbiju-stize-licna-karta-na-telefonu/
+
+  - id: esanduce
+    name:
+      sr: еСандуче / еДостава (јединствени електронски сандучић)
+      en: eSanduče / eDostava (official e-inbox)
+    owners: [ite, posta]
+    audience: [G2C, G2B]
+    does:
+      sr: Званична електронска адреса, обавезна по изменама Закона о електронској управи из 2026; Пошта у њега доставља пошиљке од јуна 2026.
+      en: Official electronic address, mandatory under the 2026 e-Government Law amendments; the Post delivers letters into it since June 2026
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://www.posta.rs/eng/info/vest-detaljnije.aspx?ID=22252
+      - https://www.tasiclaw.com/en/news/post-of-serbia-and-office-for-it-sign-cooperation-protocol-emailbox/
+
+  - id: eplati
+    name:
+      sr: еПлати (плаћање такси)
+      en: ePlati (fee payments)
+    url: https://plati.euprava.gov.rs
+    owners: [ite]
+    audience: [G2C, G2B]
+    does:
+      sr: Плаћање републичких административних такси и накнада; Apple Pay и Google Pay од 4. децембра 2026.
+      en: Pays republic administrative fees; Apple Pay and Google Pay since 4 Dec 2026
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: Поново у функцији од 16. децембра
+      en: Restored 16 Dec
+    sources:
+      - https://biznis.kurir.rs/info-biz/10193867/ponovo-placanje-administrativnih-taksi-preko-euprave
+
+  - id: jenp
+    name:
+      sr: ЈЕНП (Јединствени регистар непореских прихода)
+      en: JENP (single register of non-tax revenues)
+    owners: [rsjp, trezor]
+    audience: [G2C, G2B]
+    does:
+      sr: Каталог свих такси и накнада, са аутоматски генерисаним налозима за уплату
+      en: Catalogue of every fee, with payment slips generated automatically
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: Уредба 96/2026; плаћања од 1. јануара 2027.
+      en: Decree 96/2026; payments from 1 Jan 2027
+    sources:
+      - https://biznis.rs/vesti/srbija/sve-takse-i-naknade-na-jednom-mestu/
+
+  - id: episarnica
+    name:
+      sr: еПисарница
+      en: ePisarnica (electronic registry office)
+    owners: [ite]
+    audience: [G2C, G2B]
+    does:
+      sr: Електронско подношење поднесака било ком органу
+      en: Electronic submission to any public authority
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://euprava.gov.rs
+
+  - id: office-archiving
+    name:
+      sr: Софтвер за канцеларијско пословање и архивирање
+      en: Office-administration and archiving software
+    owners: [ite]
+    audience: [G2G]
+    does:
+      sr: Управљање документима и архивирање за органе државне управе
+      en: Back-office document management and archiving for state bodies
+    built_by:
+      sr: Asseco SEE + Standardi i rešenja (3,33 милиона евра); Saga + Asseco SEE + Info Space (2,94 милиона евра)
+      en: Asseco SEE + Standardi i rešenja (€3.33M); Saga + Asseco SEE + Info Space (€2.94M)
+    vendors: [Asseco SEE, Standardi i rešenja, Saga, Info Space]
+    status:
+      sr: ⚠ Статус није потврђен
+      en: ⚠ Status not confirmed
+    confidence: partial
+    sources:
+      - ite.gov.rs/extfile/en/654
+      - ite.gov.rs/extfile/en/788
+
+  - id: einspektor
+    name:
+      sr: еИнспектор
+      en: eInspektor
+    owners: [ite, inspections]
+    audience: [G2G, G2B]
+    does:
+      sr: Заједнички информациони систем за 41 инспекцијску службу
+      en: Shared information system for 41 inspection services
+    built_by:
+      sr: Увођење подржао НАЛЕД; развијач није утврђен
+      en: NALED supported the rollout; developer not found
+    status:
+      sr: Статус у 2026. није потврђен
+      en: 2026 status not confirmed
+    confidence: partial
+    sources:
+      - https://ite.gov.rs/vest/en/557
+
+  - id: rap
+    name:
+      sr: Регистар административних поступака (РАП)
+      en: Registry of Administrative Procedures (RAP)
+    url: https://rap.euprava.gov.rs
+    owners: [rsjp]
+    audience: [G2C, G2B]
+    does:
+      sr: Каталог од више од 6.000 административних поступака
+      en: Catalogue of more than 6,000 administrative procedures
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://biznis.rs/vesti/srbija/kancelarija-za-it-i-eupravu-poziva-gradjane-da-predloze-usluge-za-digitalizaciju/
+
+  - id: ekonsultacije
+    name:
+      sr: еКонсултације
+      en: eKonsultacije (public consultations)
+    url: https://ekonsultacije.gov.rs
+    owners: [rsjp, ite]
+    audience: [G2C, G2B]
+    does:
+      sr: Јавне консултације о нацртима прописа
+      en: Public consultation on draft regulations
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду од 2021.
+      en: Live since 2021
+    sources:
+      - https://kmp.respaweb.eu/good_practices/13
+
+  - id: open-data
+    name:
+      sr: Портал отворених података
+      en: Open data portal
+    url: https://data.gov.rs
+    owners: [ite]
+    audience: [G2C, G2B]
+    does:
+      sr: Отворени подаци државних органа
+      en: Government open data
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду; број скупова података за 2026. није пронађен
+      en: Live; no 2026 dataset count found
+    sources:
+      - https://ite.gov.rs/tekst/en/30/open-data-portal.php
+
+  - id: lpa
+    name:
+      sr: Портал ЛПА и апликација „Моја ЛПА”
+      en: LPA portal + Moja LPA app
+    url: https://lpa.gov.rs
+    owners: [ite, local-tax]
+    audience: [G2C]
+    does:
+      sr: Увид у порез на имовину и плаћање, електронска уверења
+      en: Property-tax lookup and payment, certificates
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: Поново у функцији од 19. децембра
+      en: Restored 19 Dec
+    sources:
+      - https://n1info.rs/vesti/ponovo-rade-cetiri-servisa-euprave
+
+  - id: other-ite-portals
+    name:
+      sr: Остали портали ИТЕ
+      en: Other ITE portals
+    owners: [ite]
+    does:
+      sr: Living/Working in Serbia (јединствена дозвола за боравак и рад), еКанцеларија, еТаленти, „Чувам те”
+      en: Living/Working in Serbia (single permit), eKancelarija, eTalenti, Čuvam te
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: ⚠ Нису појединачно проверени
+      en: ⚠ Not individually checked
+    confidence: partial
+    sources:
+      - https://euprava.gov.rs
+
+  - id: state-data-centre
+    name:
+      sr: Државни дата центар у Крагујевцу и државни облак
+      en: State Data Centre Kragujevac + state cloud
+    url: https://ite.gov.rs/tekst/en/34
+    owners: [ite]
+    audience: [G2G, G2B]
+    does:
+      sr: Tier IV, 14 MW; колокација и IaaS; закупци су између осталих Oracle cloud регион (2023), IBM и Huawei; планиран Блок 2 од 56 MW
+      en: Tier IV, 14 MW; colocation and IaaS; tenants include an Oracle cloud region (2023), IBM and Huawei; a 56 MW Block 2 is planned
+    built_by:
+      sr: Опрема Comtrade System Integration (3,83 милиона евра, 2022); облак Comtrade + Asseco SEE (1,81 милион евра, 2025); складиштење Comtrade + AIGO (3,22 милиона долара); бекап Saga; безбедност Pulsec (3,22 милиона евра)
+      en: Equipment Comtrade System Integration (€3.83M, 2022); cloud Comtrade + Asseco SEE (€1.81M, 2025); storage Comtrade + AIGO ($3.22M); backup Saga; security Pulsec (€3.22M)
+    vendors: [Comtrade System Integration, Asseco SEE, AIGO, Saga, Pulsec, Oracle, IBM, Huawei]
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://ite.gov.rs/tekst/en/34
+      - https://www.srbija.gov.rs/vest/en/131530/serbia-second-european-country-to-have-establish-state-oracle-cloud.php
+      - ite.gov.rs/extfile/en/1215
+      - ite.gov.rs/extfile/en/794
+      - ite.gov.rs/extfile/en/1414
+      - ite.gov.rs/extfile/en/1194
+
+  - id: second-data-centre
+    name:
+      sr: Други државни дата центар
+      en: Second government data centre
+    owners: [ite]
+    audience: [G2G]
+    does:
+      sr: Према фактографском листу ЕУ, ИТЕ управља са два државна дата центра
+      en: The EU factsheet says ITE runs two government data centres
+    built_by:
+      sr: "—"
+      en: "—"
+    status:
+      sr: Локација није потврђена
+      en: Location not confirmed
+    confidence: partial
+    sources:
+      - https://interoperable-europe.ec.europa.eu/collection/iopeu-monitoring/serbia
+
+  - id: jikm
+    name:
+      sr: Јединствена информационо-комуникациона мрежа електронске управе (ЈИКМ)
+      en: Unified eGovernment ICT network (JIKM)
+    owners: [ite]
+    audience: [G2G]
+    does:
+      sr: Мрежа која повезује републичке органе
+      en: Network linking republic-level bodies
+    built_by:
+      sr: Повезивање Asseco SEE (2022); лиценце за заштитне зидове DotNetworks (120 милиона динара)
+      en: Connectivity Asseco SEE (2022); firewall licences DotNetworks (RSD 120M)
+    vendors: [Asseco SEE, DotNetworks]
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - ite.gov.rs/extfile/en/754
+      - ite.gov.rs/extfile/en/1471
+
+  - id: gov-cert
+    name:
+      sr: CERT републичких органа
+      en: Government CERT (CERT of republic bodies)
+    url: https://ite.gov.rs/tekst/en/27/cert.php
+    owners: [ite]
+    audience: [G2G]
+    does:
+      sr: Одговор на инциденте за органе повезане на ЈИКМ
+      en: Incident response for bodies connected to JIKM
+    built_by:
+      sr: ИТЕ; тендер за CERT/SOC у пројекту EDGE поново расписан, додела није пронађена
+      en: ITE; the EDGE CERT/SOC tender was reissued and no award was found
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://ite.gov.rs/extfile/sr/6985/RFC2350_040624_c.pdf
+
+  - id: contact-centre
+    name:
+      sr: Контакт центар Владе
+      en: Government contact centre
+    owners: [ite]
+    audience: [G2C, G2G]
+    does:
+      sr: Подршка грађанима и службеницима
+      en: Support for citizens and officials
+    built_by:
+      sr: ⚠ Можда уговор за help desk из пројекта EDGE са Asseco SEE (457.000 евра, 2024)
+      en: ⚠ Possibly the EDGE help-desk contract with Asseco SEE (€457k, 2024)
+    vendors_unconfirmed: [Asseco SEE]
+    status:
+      sr: Наведен у менију ИТЕ; број телефона није пронађен
+      en: Listed by ITE; no phone number found
+    confidence: partial
+    sources:
+      - https://ite.gov.rs/vest/en/283/baby-welcome-to-the-world-parental-allowance-project-successfully-implemented-in-all-maternity-wards-in-serbia.php
+      - ite.gov.rs/extfile/en/894
+
+  - id: ai-platform
+    name:
+      sr: Национална платформа за вештачку интелигенцију
+      en: National AI platform
+    url: https://ai.gov.rs
+    owners: [ite]
+    audience: [G2B, G2G]
+    does:
+      sr: GPU кластер (4× NVIDIA DGX A100) за истраживаче и стартапе
+      en: GPU cluster (4× NVIDIA DGX A100) for researchers and startups
+    built_by:
+      sr: NVIDIA преко Eviden (Atos)
+      en: NVIDIA via Eviden (Atos)
+    vendors: [NVIDIA, Eviden (Atos)]
+    status:
+      sr: У раду; датум надоградње споран (крај 2026. или прво тромесечје 2027.)
+      en: Live; upgrade date disputed (end 2026 or Q1 2027)
+    sources:
+      - https://ai.gov.rs/tekst/en/95

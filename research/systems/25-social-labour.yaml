@@ -1,0 +1,145 @@
+# Tier 2: social protection, labour, pensions, families. Schema: research/systems/README.md
+tier: 2
+order: 25
+as_of: 2026-12-22
+sector:
+  sr: Социјална заштита, рад, пензије, породица
+  en: Social protection, labour, pensions, families
+
+systems:
+  - id: socijalna-karta
+    name:
+      sr: Социјална карта
+      en: Socijalna karta (social card register)
+    owners: [minrzs]
+    audience: [G2G]
+    does:
+      sr: Регистар социјално-економског статуса корисника права
+      en: Register of the socio-economic status of benefit recipients
+    built_by:
+      sr: ⚠ Saga (према једном новинском извору); изграђено 2018, надограђено 2021.
+      en: ⚠ Saga (one press source); built 2018, upgraded 2021
+    vendors_unconfirmed: [Saga]
+    status:
+      sr: У раду од 2022; министарство не објављује алгоритам ни изворни код
+      en: Live since 2022; the ministry withholds the algorithm and source code
+    sources:
+      - https://www.context.news/?p=91887
+      - https://n1info.rs/vesti/a11-ministarstvo-jos-krije-algoritam-socijalne-karte/
+
+  - id: sozis
+    name:
+      sr: СОЗИС
+      en: SOZIS
+    owners: [minrzs]
+    audience: [G2G]
+    does:
+      sr: Вођење предмета у центрима за социјални рад; решења о социјалној помоћи
+      en: Case management in social-work centres; social-assistance decisions
+    built_by:
+      sr: Није утврђено
+      en: Unknown
+    status:
+      sr: У раду од децембра 2021; 27 верзија до 2025.
+      en: Live since Dec 2021; 27 releases by 2025
+    sources:
+      - https://www.pravniportal.com/?p=43327
+
+  - id: croso
+    name:
+      sr: ЦРОСО
+      en: CROSO
+    url: https://portal.croso.gov.rs
+    owners: [croso]
+    audience: [G2B, G2G]
+    does:
+      sr: Јединствена пријава на обавезно социјално осигурање
+      en: Single registration for compulsory social insurance
+    built_by:
+      sr: Није утврђено
+      en: Unknown
+    status:
+      sr: У раду; ДРИ је 2025. утврдила да нема система управљања безбедношћу информација
+      en: Live; DRI found in 2025 that it has no information-security management
+    sources:
+      - https://www.danas.rs/vesti/ekonomija/dri-croso/
+
+  - id: pio
+    name:
+      sr: Е-услуге Фонда ПИО
+      en: PIO Fund e-services
+    url: https://www.pio.rs
+    owners: [pio]
+    audience: [G2C]
+    does:
+      sr: еШалтер, калкулатор пензије, „Мој стаж и пензија”, праћење предмета
+      en: e-Šalter, pension calculator, Moj staž i penzija, case tracking
+    built_by:
+      sr: Основни систем није утврђен; уговор за вештачку интелигенцију и чет-бот добио MDS Informatički inženjering (октобар 2025, 798 милиона динара)
+      en: Core system unknown; AI/chatbot contract to MDS Informatički inženjering (Oct 2025, RSD 798m)
+    vendors: [MDS Informatički inženjering]
+    status:
+      sr: У раду; око милион корисника у 2025.
+      en: Live; about 1M users in 2025
+    sources:
+      - https://www.pio.rs/
+      - https://biznis.rs/vesti/fond-pio-dodelio-ugovor-na-tenderu-vezanom-za-primenu-vestacke-inteligencije/
+
+  - id: nsz
+    name:
+      sr: Е-услуге Националне службе за запошљавање
+      en: National Employment Service e-services
+    url: https://www.nsz.gov.rs
+    owners: [nsz]
+    audience: [G2C, G2B]
+    does:
+      sr: Пријава незапослених, накнаде, уверења, радне дозволе, огласи за посао
+      en: Registration as unemployed, benefits, certificates, work permits, job board
+    built_by:
+      sr: Није утврђено
+      en: Unknown
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://www.nsz.gov.rs/
+
+  - id: ebeba
+    name:
+      sr: еБеба („Бебо, добро дошла на свет”)
+      en: eBeba ("Bebo, dobro došla na svet")
+    owners: [ite]
+    owner_note:
+      sr: са више министарстава
+      en: with several ministries
+    audience: [G2C]
+    does:
+      sr: Из породилишта — упис у матичну књигу рођених, пребивалиште, здравствено осигурање, захтев за родитељски додатак
+      en: From the maternity ward — birth registration, residence, health insurance, parental-allowance request
+    built_by:
+      sr: ИТЕ
+      en: ITE
+    status:
+      sr: У раду од 2016; поново у функцији од 19. децембра
+      en: Live since 2016; restored 19 Dec
+    sources:
+      - https://www.danas.rs/drustvo/predstavljen-informacioni-sistem-bebo-dobro-dosla-na-svet/
+      - https://n1info.rs/vesti/ponovo-rade-cetiri-servisa-euprave
+
+  - id: evrtic
+    name:
+      sr: еВртић
+      en: eVrtić
+    owners: [ite, preschools]
+    audience: [G2C]
+    does:
+      sr: Пријаве за упис у вртић
+      en: Kindergarten applications
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: Упис за 2026. отворен у фебруару
+      en: 2026 enrolment opened in February
+    sources:
+      - https://ite.gov.rs

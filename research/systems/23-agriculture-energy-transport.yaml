@@ -1,0 +1,181 @@
+# Tier 2: agriculture, energy, transport, tourism, statistics. Schema: research/systems/README.md
+tier: 2
+order: 23
+as_of: 2026-12-22
+sector:
+  sr: Пољопривреда, енергетика, саобраћај, туризам, статистика
+  en: Agriculture, energy, transport, tourism, statistics
+
+systems:
+  - id: eagrar
+    name:
+      sr: еАграр
+      en: eAgrar
+    url: https://eagrar.gov.rs
+    owners: [mpsv, uap]
+    audience: [G2B, G2C]
+    does:
+      sr: Регистар пољопривредних газдинстава и пријаве за подстицаје; око 350.000 газдинстава
+      en: Farm register and subsidy applications; about 350k farms
+    built_by:
+      sr: ⚠ Није утврђено; тендер који је финансирала Светска банка поништен је 2022.
+      en: ⚠ Unknown; a World Bank-funded tender was cancelled in 2022
+    status:
+      sr: У раду од 2023.
+      en: Live since 2023
+    sources:
+      - https://documents1.worldbank.org/curated/en/099012325123093108/text/P167634-833d5fb5-dcbd-43cb-9d11-85edc8ce2906.txt
+
+  - id: iacs
+    name:
+      sr: IACS, прва фаза
+      en: IACS phase I
+    owners: [mpsv]
+    audience: [G2G, G2B]
+    does:
+      sr: Интегрисани систем управљања и контроле по правилима заједничке пољопривредне политике ЕУ
+      en: Integrated administration and control system for the EU common agricultural policy
+    built_by:
+      sr: ИПА ЕУ; уговор додељен у октобру 2025, извођач није утврђен
+      en: EU IPA; contract awarded Oct 2025, winner not found
+    status:
+      sr: У изградњи
+      en: Being built
+    confidence: partial
+    sources:
+      - https://cfcu.gov.rs/sr/tender/development-of-the-operational-integrated-administration-and-control-system-iacs-i-phase-in-line-with-eu-cap-requirements/
+
+  - id: animal-id
+    name:
+      sr: Централна база за обележавање животиња
+      en: Central animal ID database
+    owners: [veterina]
+    audience: [G2B, G2G]
+    does:
+      sr: Обележавање и кретање стоке; евиденција газдинстава
+      en: Livestock identification and movement; holding register
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://www.srbija.gov.rs/vest/en/25882/more-than-a-million-farm-animals-marked-in-serbia.php
+
+  - id: energy-permits
+    name:
+      sr: Енергетске дозволе и обновљиви извори (27 е-услуга)
+      en: Energy permits and renewables (27 e-services)
+    owners: [mre]
+    audience: [G2B]
+    does:
+      sr: Енергетске дозволе, статус повлашћеног произвођача, процена утицаја на животну средину
+      en: Energy permits, privileged-producer status, environmental impact assessments
+    built_by:
+      sr: Пројекат РСЈП-а, финансирала ЕБРД
+      en: RSJP project, EBRD-funded
+    status:
+      sr: У раду од јула 2024.
+      en: Live since July 2024
+    sources:
+      - https://balkangreenenergynews.com/rs/srbija-digitalizovala-izdavanje-dozvola-u-energetici/
+
+  - id: energy-vulnerable
+    name:
+      sr: Пријава за статус енергетски угроженог купца
+      en: Energy-vulnerable customer applications
+    owners: [mre, local-gov]
+    audience: [G2C]
+    does:
+      sr: Попусти на струју, гас и грејање; одлуку доноси општина
+      en: Discounts on electricity, gas and heating; the municipality decides
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: Електронски од маја 2026.
+      en: Online since May 2026
+    sources:
+      - https://balkangreenenergynews.com/rs/otvorene-prijave-za-popust-na-struju-gas-grejanje-preko-platforme-euprava/
+
+  - id: mre-integrated
+    name:
+      sr: Интегрисани информациони систем Министарства рударства и енергетике
+      en: MoME integrated information system
+    owners: [mre]
+    audience: [G2B, G2C]
+    does:
+      sr: Поступци у рударству и геологији, подстицаји за енергетску ефикасност
+      en: Mining and geology procedures, energy-efficiency subsidies
+    built_by:
+      sr: Тендер из фебруара 2024. (280 милиона динара); изабрани понуђач није утврђен
+      en: Tendered Feb 2024 (RSD 280m); winner not found
+    status:
+      sr: Није познато
+      en: Unknown
+    confidence: partial
+    sources:
+      - https://www.021.rs/info/srbija/366990/ministarstvo-rudarstva-za-izradu-energetskog-portala-daje-280-miliona-dinara
+
+  - id: vehicle-inspection
+    name:
+      sr: Систем техничких прегледа возила (CISTEP)
+      en: Vehicle technical-inspection system (CISTEP)
+    owners: [ite]
+    owner_note:
+      sr: апликација ИТЕ; власник система CISTEP није јасан
+      en: ITE app; owner of CISTEP unclear
+    audience: [G2B, G2G]
+    does:
+      sr: Евидентира сваки преглед у реалном времену; подаци иду МУП-у
+      en: Records each inspection in real time; data goes to MUP
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: Апликација ИТЕ поново у функцији од 14. децембра; пуна примена CISTEP планирана од 1. јануара 2027.
+      en: ITE app restored 14 Dec; full CISTEP use planned from 1 Jan 2027
+    confidence: partial
+    sources:
+      - https://n1info.rs/magazin/auto/novi-digitalni-sistem-tehnickih-pregleda-sta-se-menja-za-vozace/
+      - https://www.srbija.gov.rs/vest/1014162
+
+  - id: eturista
+    name:
+      sr: еТуриста
+      en: eTurista
+    url: https://eturista.gov.rs
+    owners: [mto]
+    audience: [G2B, G2C, G2G]
+    does:
+      sr: Пријава гостију, боравишна такса, регистар смештаја, ваучери; подаци иду РЗС-у
+      en: Guest registration, tourist tax, accommodation register, vouchers; feeds the statistics office
+    built_by:
+      sr: Набавила и одржава ИТЕ; извођач Comtrade System Integration. ДРИ (2025) — нема уговора између министарства и извођача, извођач има пун приступ продукцији
+      en: Procured and maintained by ITE; vendor Comtrade System Integration. DRI (2025) — no ministry–vendor contract; the vendor has full production access
+    vendors: [Comtrade System Integration]
+    status:
+      sr: Поново у функцији од 19. децембра
+      en: Restored 19 Dec
+    sources:
+      - https://biznis.rs/vesti/srbija/dri-ministarstvo-turizma-i-omladine-mora-da-unapredi-upravljanje-sistemom-eturista/
+
+  - id: rzs-systems
+    name:
+      sr: ИСТ и UNICAPI Републичког завода за статистику
+      en: SORS IST + UNICAPI
+    url: https://www.stat.gov.rs
+    owners: [rzs]
+    audience: [G2G, G2C]
+    does:
+      sr: Прикупљање и обрада података анкета и пописа (CAPI, CATI, CAWI)
+      en: Survey and census collection and processing (CAPI, CATI, CAWI)
+    built_by:
+      sr: РЗС сопственим снагама
+      en: SORS in-house
+    status:
+      sr: Коришћено за попис 2022.
+      en: Used for the 2022 census
+    sources:
+      - https://www.stat.gov.rs/media/5054/5_ikt-resenja_popis2021.pdf

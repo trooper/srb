@@ -1,0 +1,81 @@
+# Air quality and environment. Schema: research/unofficial/README.md
+order: 53
+as_of: 2026-12-23
+category:
+  sr: Квалитет ваздуха и животна средина
+  en: Air quality and environment
+note:
+  sr: Државна мрежа за мерење квалитета ваздуха (Агенција за заштиту животне средине) још није у званичном инвентару.
+  en: The state air-quality network (Environmental Protection Agency, SEPA) is not in the official inventory yet.
+
+projects:
+  - id: klimerko
+    name:
+      sr: Климерко
+      en: Klimerko
+    url: https://klimerko.org
+    made_by: {sr: "Descon, Интернет друштво Србије", en: "Descon, Internet Society of Serbia"}
+    maker_kind: community
+    kind: device
+    does:
+      sr: Уређај „уради сам” за мерење суспендованих честица и јавна мапа
+      en: DIY particulate-matter sensor and public map
+    relation: fills-gap
+    open_source:
+      repo: https://github.com/DesconBelgrade/Klimerko
+      license: GPL-3.0
+    active: true
+    status:
+      sr: Сајт ради 2026; фирмвер непромењен од јануара 2023.
+      en: Site live 2026; firmware unchanged since Jan 2023
+    funding:
+      sr: Донације
+      en: Donations
+    sources:
+      - https://klimerko.org
+      - https://github.com/DesconBelgrade/Klimerko
+
+  - id: bos-air-network
+    name:
+      sr: Грађанска мрежа за мерење ваздуха БОС-а
+      en: BOS citizen air-quality network
+    url: https://bos.rs
+    made_by: {sr: Београдска отворена школа, en: Belgrade Open School}
+    maker_kind: ngo
+    kind: community
+    does:
+      sr: Мрежа сензора (200 нових у фебруару 2024); извештај о подацима за 2025. (јануар 2026); ⚠ користи Климерко и шаље податке на Sensor.Community
+      en: Sensor network (200 more in Feb 2024); report on 2025 data (Jan 2026); ⚠ uses Klimerko and feeds Sensor.Community
+    relation: fills-gap
+    active: true
+    status:
+      sr: Активна
+      en: Active
+    funding:
+      sr: USAID (пројекат „Заједно за животну средину”); стање после гашења USAID-а 2025. није познато
+      en: USAID ("Zajedno za životnu sredinu"); status after USAID's 2025 shutdown unknown
+    sources:
+      - https://bos.rs/en/news/77/1600
+      - https://zazivotnusredinu.bos.rs
+
+  - id: xeco-air
+    name:
+      sr: xEco Ваздух и Квалитет ваздуха
+      en: xEco Vazduh / Kvalitet vazduha
+    url: https://kvalitet-vazduha.rs
+    made_by: xEco – Ekstremna ekologija; Kvaliteta Zraka j.d.o.o.
+    maker_kind: company
+    kind: platform
+    does:
+      sr: Поново објављују податке државних мерних станица, грађанских сензора (xEco) и прогнозе
+      en: Re-publish state air-station data, citizen sensors (xEco) and forecasts
+    relation: uses-data
+    relates_to: [open-data]
+    open_source: false
+    active: true
+    status:
+      sr: xEco 2021–22; Квалитет ваздуха активан у новембру 2026.
+      en: xEco 2021–22; Kvalitet vazduha active in Nov 2026
+    sources:
+      - https://xeco.info
+      - https://kvalitet-vazduha.rs

@@ -1,0 +1,94 @@
+# Reporting local problems. Schema: research/unofficial/README.md
+order: 10
+as_of: 2026-12-23
+category:
+  sr: Пријава комуналних проблема
+  en: Reporting local problems
+note:
+  sr: Сваки град има свој канал за пријаве, а државни API за пријем пријава не постоји. Грађани и удружења зато изнова праве исту апликацију (фотографија, мапа, прослеђивање), морају да наглашавају да није званична и пријаве прослеђују ручно.
+  en: Every city has its own reporting channel and there is no national intake API. Citizens and NGOs therefore keep rebuilding the same app (photo, map, forward), must state that it is not official, and forward reports by hand.
+
+projects:
+  - id: bravo-prijavi-problem
+    name:
+      sr: Браво — Пријави проблем
+      en: Bravo – Prijavi problem (Report a Problem)
+    url: https://play.google.com/store/apps/details?id=rs.org.bravo.prijaviproblem
+    made_by: {sr: Грађански покрет Браво! (Нови Сад), en: Građanski pokret Bravo! (Novi Sad)}
+    maker_kind: movement
+    kind: app
+    does:
+      sr: Пријава проблема фотографијом и на мапи, прослеђивање градским службама (ЈКП, инспекција) и праћење стања пријаве
+      en: Photo-and-map problem reports forwarded to city services (utility companies, inspection), with status tracking
+    relation: fills-gap
+    active: true
+    status:
+      sr: Ажурирана 4. јуна 2026; више од 50 инсталација
+      en: Updated 4 June 2026; 50+ installs
+    sources:
+      - https://play.google.com/store/apps/details?id=rs.org.bravo.prijaviproblem
+
+  - id: problem-lokator
+    name:
+      sr: Проблем локатор
+      en: Problem Lokator (Problem Locator)
+    url: https://problem-lokator.rs/
+    made_by: {sr: Бечејско удружење младих (БУМ); израда Deutrix, en: Bečejsko udruženje mladih (BUM); built by Deutrix}
+    maker_kind: ngo
+    kind: platform
+    does:
+      sr: Сајт и Android апликација за пријаву комуналних проблема; наводи да „не замењује” инспекцију ни позивне центре
+      en: Website and Android app for reporting local problems; says it "does not replace" inspection or call centres
+    relation: fills-gap
+    active: true
+    status:
+      sr: Први пут покренут 2015, поново покренут; апликација ажурирана 19. јула 2026; више од 500 инсталација
+      en: First launched 2015, relaunched; app updated 19 July 2026; 500+ installs
+    funding:
+      sr: Olof Palme International Center
+      en: Olof Palme International Center
+    sources:
+      - https://problem-lokator.rs/o-aplikaciji
+      - https://play.google.com/store/apps/details?id=com.problem.lokator
+
+  - id: gradjanski-preokret-prijavi
+    name:
+      sr: Пријави проблем (Зрењанин)
+      en: Prijavi problem (Zrenjanin)
+    url: https://gradjanskipreokret.rs
+    made_by: {sr: Грађански преокрет, en: Građanski preokret}
+    maker_kind: ngo
+    kind: platform
+    does:
+      sr: Пријаве комуналних проблема и неправилности у раду службеника, које удружење подноси уместо грађана; упоредо са градским „Системом 48”
+      en: Reports of local problems and official misconduct, which the NGO files on citizens' behalf; alongside the city's "Sistem 48"
+    relation: fills-gap
+    active: unknown
+    status:
+      sr: Покренута у мају 2021; данашње стање није познато
+      en: Launched May 2021; current status unknown
+    funding:
+      sr: Грант ЦРТА
+      en: CRTA grant
+    confidence: partial
+    sources:
+      - 021.rs/info/vojvodina/273208
+
+  - id: redar
+    name:
+      sr: Редар
+      en: Redar
+    url: https://redar.rs
+    made_by: Cloud City
+    maker_kind: company
+    kind: app
+    does:
+      sr: Пријава проблема, обавештења о прекидима и локалне анкете; сајт и апликације за iOS и Android; најављене везе са општинама и ЈКП
+      en: Problem reports, outage notices and local polls; website and iOS/Android apps; links to municipalities and utility companies planned
+    relation: fills-gap
+    active: true
+    status:
+      sr: Покренут 27. новембра 2026; отворени код најављен, још није објављен
+      en: Launched 27 Nov 2026; open source promised, not yet published
+    sources:
+      - novosti.rs/…/1675197

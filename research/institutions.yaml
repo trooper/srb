@@ -1,0 +1,292 @@
+# Institutions that research/systems/*.yaml refers to by id (the `owners:` field).
+#
+#   sr        official name, Cyrillic (master)
+#   sr_short  abbreviation or short name used in tables (optional)
+#   en        English name (official English name where one exists)
+#   en_short  English abbreviation used in tables (optional)
+#   kind      ministry | body | service | agency | fund | court | independent | company | local | other
+#
+# Latin Serbian is generated from `sr`, never stored. Keep ids lowercase ASCII.
+
+ite:
+  sr: Канцеларија за информационе технологије и електронску управу
+  sr_short: ИТЕ
+  en: Office for IT and eGovernment
+  en_short: ITE
+  kind: service
+mduls:
+  sr: Министарство државне управе и локалне самоуправе
+  sr_short: МДУЛС
+  en: Ministry of Public Administration and Local Self-Government
+  en_short: MDULS
+  kind: ministry
+rsjp:
+  sr: Републички секретаријат за јавне политике
+  sr_short: РСЈП
+  en: Republic Secretariat for Public Policies
+  en_short: RSJP
+  kind: body
+suk:
+  sr: Служба за управљање кадровима
+  sr_short: СУК
+  en: Human Resource Management Service
+  en_short: SUK
+  kind: service
+mup:
+  sr: Министарство унутрашњих послова
+  sr_short: МУП
+  en: Ministry of Interior
+  en_short: MUP
+  kind: ministry
+msp:
+  sr: Министарство спољних послова
+  sr_short: МСП
+  en: Ministry of Foreign Affairs
+  en_short: MFA
+  kind: ministry
+mof:
+  sr: Министарство финансија
+  sr_short: МФ
+  en: Ministry of Finance
+  en_short: MoF
+  kind: ministry
+purs:
+  sr: Пореска управа
+  en: Tax Administration
+  kind: body
+trezor:
+  sr: Управа за трезор
+  en: Treasury Administration
+  kind: body
+carina:
+  sr: Управа царина
+  en: Customs Administration
+  kind: body
+ujn:
+  sr: Канцеларија за јавне набавке
+  en: Public Procurement Office
+  kind: body
+apr:
+  sr: Агенција за привредне регистре
+  sr_short: АПР
+  en: Serbian Business Registers Agency
+  en_short: SBRA
+  kind: agency
+rgz:
+  sr: Републички геодетски завод
+  sr_short: РГЗ
+  en: Republic Geodetic Authority
+  en_short: RGA
+  kind: body
+mgsi:
+  sr: Министарство грађевинарства, саобраћаја и инфраструктуре
+  sr_short: МГСИ
+  en: Ministry of Construction, Transport and Infrastructure
+  en_short: MoCTI
+  kind: ministry
+mpsv:
+  sr: Министарство пољопривреде, шумарства и водопривреде
+  sr_short: МПШВ
+  en: Ministry of Agriculture, Forestry and Water Management
+  en_short: MoA
+  kind: ministry
+uap:
+  sr: Управа за аграрна плаћања
+  en: Directorate for Agrarian Payments
+  kind: body
+veterina:
+  sr: Управа за ветерину
+  en: Veterinary Directorate
+  kind: body
+mre:
+  sr: Министарство рударства и енергетике
+  sr_short: МРЕ
+  en: Ministry of Mining and Energy
+  en_short: MoME
+  kind: ministry
+mto:
+  sr: Министарство туризма и омладине
+  en: Ministry of Tourism and Youth
+  kind: ministry
+rzs:
+  sr: Републички завод за статистику
+  sr_short: РЗС
+  en: Statistical Office of the Republic of Serbia
+  en_short: SORS
+  kind: body
+alsu:
+  sr: Агенција за лиценцирање стечајних управника
+  sr_short: АЛСУ
+  en: Agency for Licensing of Bankruptcy Administrators
+  en_short: ALSU
+  kind: agency
+moh:
+  sr: Министарство здравља
+  sr_short: МЗ
+  en: Ministry of Health
+  en_short: MoH
+  kind: ministry
+batut:
+  sr: Институт за јавно здравље Србије „Др Милан Јовановић Батут”
+  sr_short: Батут
+  en: Institute of Public Health of Serbia (Batut)
+  en_short: Batut
+  kind: body
+rfzo:
+  sr: Републички фонд за здравствено осигурање
+  sr_short: РФЗО
+  en: Republic Health Insurance Fund
+  en_short: RFZO
+  kind: fund
+alims:
+  sr: Агенција за лекове и медицинска средства Србије
+  sr_short: АЛИМС
+  en: Medicines and Medical Devices Agency of Serbia
+  en_short: ALIMS
+  kind: agency
+health-institutions:
+  sr: Здравствене установе (свака засебно)
+  en: Health institutions (each on its own)
+  kind: other
+minrzs:
+  sr: Министарство за рад, запошљавање, борачка и социјална питања
+  sr_short: МинРЗС
+  en: Ministry of Labour, Employment, Veteran and Social Affairs
+  en_short: MinRZS
+  kind: ministry
+croso:
+  sr: Централни регистар обавезног социјалног осигурања
+  sr_short: ЦРОСО
+  en: Central Register of Compulsory Social Insurance
+  en_short: CROSO
+  kind: body
+pio:
+  sr: Републички фонд за пензијско и инвалидско осигурање
+  sr_short: Фонд ПИО
+  en: Pension and Disability Insurance Fund
+  en_short: PIO Fund
+  kind: fund
+nsz:
+  sr: Национална служба за запошљавање
+  sr_short: НСЗ
+  en: National Employment Service
+  en_short: NSZ
+  kind: body
+preschools:
+  sr: Предшколске установе (локалне самоуправе)
+  en: Preschool institutions (local governments)
+  kind: local
+mp:
+  sr: Министарство просвете
+  sr_short: МП
+  en: Ministry of Education
+  en_short: MoE
+  kind: ministry
+zvkov:
+  sr: Завод за вредновање квалитета образовања и васпитања
+  sr_short: ЗВКОВ
+  en: Institute for Education Quality Evaluation
+  en_short: ZVKOV
+  kind: body
+mpravde:
+  sr: Министарство правде
+  sr_short: МПравде
+  en: Ministry of Justice
+  en_short: MoJ
+  kind: ministry
+uiks:
+  sr: Управа за извршење кривичних санкција
+  sr_short: УИКС
+  en: Prison Administration
+  en_short: UIKS
+  kind: body
+courts:
+  sr: Судови
+  en: Courts
+  kind: court
+supreme-court:
+  sr: Врховни суд
+  en: Supreme Court
+  kind: court
+prosecution:
+  sr: Јавно тужилаштво
+  en: Public Prosecution Service
+  kind: court
+notary-chamber:
+  sr: Јавнобележничка комора Србије
+  en: Notary Chamber of Serbia
+  kind: other
+glasnik:
+  sr: ЈП „Службени гласник”
+  en: Official Gazette (public enterprise)
+  kind: company
+constitutional-court:
+  sr: Уставни суд
+  en: Constitutional Court
+  kind: court
+rik:
+  sr: Републичка изборна комисија
+  sr_short: РИК
+  en: Republic Electoral Commission
+  en_short: RIK
+  kind: independent
+acas:
+  sr: Агенција за спречавање корупције
+  sr_short: АСК
+  en: Agency for Prevention of Corruption
+  en_short: ACAS
+  kind: independent
+inspections:
+  sr: Инспекцијске службе
+  en: Inspection services
+  kind: other
+local-tax:
+  sr: Локалне пореске администрације
+  en: Local tax administrations
+  kind: local
+local-gov:
+  sr: Јединице локалне самоуправе
+  en: Local governments
+  kind: local
+posta:
+  sr: ЈП „Пошта Србије”
+  en: Post of Serbia
+  kind: company
+moc:
+  sr: Министарство културе
+  en: Ministry of Culture
+  kind: ministry
+national-library:
+  sr: Народна библиотека Србије
+  en: National Library of Serbia
+  kind: body
+heritage-institute:
+  sr: Републички завод за заштиту споменика културе
+  en: Republic Institute for the Protection of Cultural Monuments
+  kind: body
+nbs:
+  sr: Народна банка Србије
+  sr_short: НБС
+  en: National Bank of Serbia
+  en_short: NBS
+  kind: independent
+ratel:
+  sr: Регулаторна агенција за електронске комуникације и поштанске услуге
+  sr_short: РАТЕЛ
+  en: Regulatory Agency for Electronic Communications and Postal Services
+  en_short: RATEL
+  kind: independent
+khov:
+  sr: Комисија за хартије од вредности
+  en: Securities Commission
+  kind: independent
+putevi:
+  sr: ЈП „Путеви Србије”
+  en: Roads of Serbia (public enterprise)
+  kind: company
+eps:
+  sr: Електропривреда Србије
+  sr_short: ЕПС
+  en: Electric Power Industry of Serbia
+  en_short: EPS
+  kind: company

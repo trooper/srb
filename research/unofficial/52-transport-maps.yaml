@@ -1,0 +1,170 @@
+# Public transport and maps. Schema: research/unofficial/README.md
+order: 52
+as_of: 2026-12-23
+category:
+  sr: Јавни превоз и мапе
+  en: Public transport and maps
+note:
+  sr: Градски системи јавног превоза нису у званичном инвентару (воде их градови). Подаци у реалном времену нису отворени, па их апликације добијају обрнутим инжењерингом.
+  en: City transit systems are not in the official inventory (cities run them). Real-time data is not open, so apps get it by reverse engineering.
+
+projects:
+  - id: bgpp
+    name:
+      sr: BG++ и srbus-tui
+      en: BG++ / srbus-tui
+    url: https://bgpp.misa.st
+    made_by: MikMik1011
+    maker_kind: individual
+    kind: platform
+    does:
+      sr: Доласци возила у реалном времену у Београду, Новом Саду и Нишу, преко API-ја BusLogic добијених обрнутим инжењерингом
+      en: Live arrivals in Belgrade, Novi Sad and Niš, proxied from reverse-engineered BusLogic APIs
+    relation: fills-gap
+    open_source:
+      repo: https://github.com/MikMik1011/bgpp
+      license: AGPL-3.0 / GPL-3.0
+    active: true
+    status:
+      sr: Измене 1. новембра 2026. (srbus-tui јануар 2024)
+      en: Changes 1 Nov 2026 (srbus-tui Jan 2024)
+    sources:
+      - https://github.com/MikMik1011/bgpp
+
+  - id: gspns-api
+    name:
+      sr: GSPNS API
+      en: GSPNS API
+    url: https://github.com/apollo4labs/gspns-api
+    made_by: apollo4labs
+    maker_kind: community
+    kind: dataset
+    does:
+      sr: OpenAPI спецификација за online.nsmart.rs (ЈГСП Нови Сад), са крајњим тачкама и API кључем извученим из Android апликације
+      en: OpenAPI spec for online.nsmart.rs (JGSP Novi Sad), with endpoints and API key recovered from the Android app
+    relation: fills-gap
+    open_source:
+      repo: https://github.com/apollo4labs/gspns-api
+      license: MIT
+    active: true
+    status:
+      sr: Измене 17. децембра 2026; настало у оквиру универзитетског курса
+      en: Changes 17 Dec 2026; made for a university course
+    sources:
+      - https://github.com/apollo4labs/gspns-api
+
+  - id: stize
+    name:
+      sr: Стиже
+      en: Stiže
+    url: https://stize.app
+    made_by: theoutlines
+    maker_kind: individual
+    kind: app
+    does:
+      sr: Доласци у Београду у реалном времену, уз ред вожње као резерву
+      en: Live Belgrade arrivals with timetable fallback
+    relation: fills-gap
+    relates_to: [open-data]
+    open_source:
+      license: AGPL-3.0
+    active: true
+    status:
+      sr: Измене 23. децембра 2026.
+      en: Changes 23 Dec 2026
+    sources:
+      - https://stize.app
+
+  - id: city-dashboard
+    name:
+      sr: City Dashboard
+      en: City Dashboard
+    url: https://github.com/dzarlax/city-dashboard
+    made_by: dzarlax
+    maker_kind: individual
+    kind: app
+    does:
+      sr: Апликација за три града која сваког дана преузима GTFS редове вожње са data.gov.rs
+      en: A three-city app that downloads GTFS timetables daily from data.gov.rs
+    relation: uses-data
+    relates_to: [open-data]
+    open_source:
+      repo: https://github.com/dzarlax/city-dashboard
+      license: {sr: без лиценце, en: no licence}
+    active: true
+    status:
+      sr: Измене 17. децембра 2026.
+      en: Changes 17 Dec 2026
+    sources:
+      - https://github.com/dzarlax/city-dashboard
+
+  - id: red-voznje-ns
+    name:
+      sr: Ред вожње Нови Сад
+      en: Red vožnje Novi Sad (timetables)
+    url: https://github.com/Crystal-Pigeon
+    made_by: Crystal-Pigeon
+    maker_kind: community
+    kind: app
+    does:
+      sr: Редови вожње градског превоза у Новом Саду
+      en: Novi Sad city-transit timetables
+    relation: fills-gap
+    open_source:
+      repo: https://github.com/Crystal-Pigeon
+      license: GPL-3.0
+    active: false
+    status:
+      sr: Последња измена 2021.
+      en: Last change 2021
+    sources:
+      - https://github.com/Crystal-Pigeon
+
+  - id: nsmarter-timey
+    name:
+      sr: NSmarter и Timey
+      en: NSmarter / Timey
+    url: https://thetimey.com
+    made_by: {sr: није наведено, en: not stated}
+    maker_kind: company
+    kind: app
+    does:
+      sr: Доласци у Новом Саду и Нишу; редови вожње, са подацима ГСП Београд од 5. новембра 2026.
+      en: Live arrivals in Novi Sad and Niš; timetables, with GSP Belgrade data dated 5 Nov 2026
+    relation: fills-gap
+    open_source: false
+    active: unknown
+    status:
+      sr: NSmarter непознато; Timey активан
+      en: NSmarter unknown; Timey active
+    confidence: partial
+    sources:
+      - https://thetimey.com/sr/srbija/izvori
+      - https://play.google.com/store/apps/details?id=app.transit
+
+  - id: osm-serbia
+    name:
+      sr: OpenStreetMap Србија
+      en: OpenStreetMap Serbia
+    url: https://gitlab.com/osm-serbia
+    made_by: OSM Serbia
+    maker_kind: community
+    kind: community
+    does:
+      sr: Увоз адресног регистра РГЗ-а (око 2,5 милиона адреса, 70% до марта 2024, дневни извештаји о квалитету) и просторних јединица; линије јавног превоза у Београду из GTFS-а (2021)
+      en: Imports the RGZ address register (~2.5M addresses, 70% by March 2024, daily quality dashboards) and spatial units; Belgrade transit lines from GTFS (2021)
+    relation: uses-data
+    relates_to: [rgz-registers, geosrbija, open-data]
+    open_source:
+      repo: https://gitlab.com/osm-serbia
+      license: {sr: "јавни GitLab, без лиценце", en: "public GitLab, no licence"}
+    active: true
+    status:
+      sr: Измене 19. децембра 2026; грешке у регистру РГЗ-а које провере откривају не враћају се РГЗ-у
+      en: Changes 19 Dec 2026; RGZ register errors surfaced by the checks are not sent back to RGZ
+    funding:
+      sr: Волонтери
+      en: Volunteers
+    sources:
+      - https://wiki.openstreetmap.org/wiki/Serbia/Projekti/Adresni_registar
+      - https://dina.openstreetmap.rs

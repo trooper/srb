@@ -1,0 +1,203 @@
+# Tier 2: health. Schema: research/systems/README.md
+tier: 2
+order: 24
+as_of: 2026-12-22
+sector:
+  sr: Здравство
+  en: Health
+
+systems:
+  - id: izis
+    name:
+      sr: ИЗИС (са „Мој доктор”, еРецептом и еУпутом)
+      en: IZIS (incl. Moj doktor, eRecept, eUput)
+    owners: [moh]
+    owner_note:
+      sr: Батут је руковалац подацима
+      en: Batut is the data controller
+    audience: [G2G, G2C]
+    does:
+      sr: Централно здравствено чвориште — електронски рецепт, електронски упут, заказивање код специјалисте, регистри
+      en: Central health hub — e-prescription, e-referral, specialist booking, registers
+    built_by:
+      sr: Телеком Србија, Медицинска информатика (уговор из 2015)
+      en: Telekom Srbija, Medicinska informatika (2015 contract)
+    vendors: [Telekom Srbija]
+    status:
+      sr: У раду; „нова ИЗИС платформа” најављена 2022.
+      en: Live; a "new IZIS platform" was announced in 2022
+    sources:
+      - https://www.dri.rs/storage/upload/documents/revision/2021/2020-1-SV%20Informaciona%20bezbednost%20u%20zdravstvenim%20informacionim%20sistemima.pdf
+
+  - id: ekarton
+    name:
+      sr: еКартон (национални електронски здравствени картон)
+      en: eKarton (national health record)
+    owners: [moh]
+    audience: [G2G, G2C]
+    does:
+      sr: Дијагнозе, лекови, лабораторијски налази, снимања, вакцинације
+      en: Diagnoses, medicines, lab results, imaging, vaccinations
+    built_by:
+      sr: NITES Group
+      en: NITES Group
+    vendors: [NITES Group]
+    status:
+      sr: Пилот у четири установе од фебруара 2026; постепено увођење
+      en: Pilot in 4 institutions since Feb 2026; phased rollout
+    sources:
+      - https://nites.eu/ekarton-ehr-public-healthcare-platform-enters-pilot-stage-in-serbia/
+      - https://www.novosti.rs/drustvo/vesti/1579227/svi-nalazi-pacijenta-kartonu-cetiri-centra-pocela-primena-elektronskog-zdravstvenog-dokumenta-ove-podatke-sadrzati
+
+  - id: ezdravlje
+    name:
+      sr: Портал и апликација еЗдравље
+      en: eZdravlje portal and app
+    owners: [moh, ite]
+    audience: [G2C]
+    does:
+      sr: Заказивање прегледа, налази, еКартон, видео-консултације
+      en: Patient bookings, results, eKarton, video consultations
+    built_by:
+      sr: ИТЕ је издавач апликације
+      en: ITE is the app publisher
+    status:
+      sr: У раду; обуку корисника од јула 2026. спроводе УНДП и СЗО уз средства ЕУ
+      en: Live; EU-funded UNDP/WHO user training since July 2026
+    sources:
+      - https://apps.apple.com/rs/app/ezdravlje-rs/id1602022063
+      - https://www.undp.org/serbia/news/training-sessions-ehealth-platform-users
+
+  - id: ebolovanje
+    name:
+      sr: еБоловање – послодавац
+      en: eBolovanje – employer service
+    owners: [ite, moh, rfzo]
+    audience: [G2B]
+    does:
+      sr: Електронске дознаке за боловање послодавцима; захтеви за рефундацију РФЗО-у
+      en: Sick-leave certificates sent to employers electronically; refund claims to RFZO
+    built_by:
+      sr: ИТЕ са Министарством здравља и РФЗО-ом
+      en: ITE with MoH and RFZO
+    status:
+      sr: Обавезно за правна лица од 1. јануара 2026; електронска рефундација од 1. априла 2026; предузетници са запосленима од 1. јануара 2027.
+      en: Mandatory for companies from 1 Jan 2026; e-refunds from 1 Apr 2026; entrepreneurs with staff from 1 Jan 2027
+    sources:
+      - https://kpmg.com/rs/sr/analize-i-istrazivanja/poreske-vesti/2025/12/pocetak-primene-sistema-e-bolovanje-poslodavac.html
+      - https://biznis.rs/preduzetnik/porezi/e-bolovanje-od-1-januara-obavezno-za-preduzetnike-koji-imaju-zaposlene/
+
+  - id: rfzo
+    name:
+      sr: МЕОП РФЗО-а, систем здравствених картица, провера осигурања
+      en: RFZO MEOP, health-card system, insurance status
+    url: https://www.rfzo.rs
+    owners: [rfzo]
+    audience: [G2G, G2C]
+    does:
+      sr: Регистар осигураника и права; здравствене картице; веза са ЦРОСО
+      en: Register of insured persons and entitlements; health cards; link to CROSO
+    built_by:
+      sr: Изградио Електротехнички факултет у Београду (2006); одржавају Soneco и Heliant (око 23–28 милиона динара годишње)
+      en: Built by the School of Electrical Engineering, Belgrade (2006); maintained by Soneco + Heliant (about RSD 23–28m a year)
+    vendors: [Soneco, Heliant]
+    status:
+      sr: У раду (Java EE, WSO2)
+      en: Live (Java EE, WSO2)
+    sources:
+      - https://www.dri.rs/storage/newaudits/2023-1-SV%20Informacioni%20sistem%20RFZO.pdf
+
+  - id: waiting-lists
+    name:
+      sr: Листе чекања РФЗО-а
+      en: RFZO waiting lists
+    owners: [rfzo, health-institutions]
+    audience: [G2C]
+    does:
+      sr: Објављује редове чекања за операције и дијагностику
+      en: Publishes queues for surgery and diagnostics
+    built_by:
+      sr: Није утврђено
+      en: Unknown
+    status:
+      sr: Дигитализација обећана за 2024; листе се и даље састављају из података болница
+      en: Digitisation promised for 2024; lists still assembled from hospital data
+    confidence: partial
+    sources:
+      - https://n1info.rs/vesti/saveti-sta-da-rade-pacijenti-obisani-sa-liste-cekanja/
+
+  - id: batut-registers
+    name:
+      sr: Регистри Института „Батут”
+      en: Batut public-health registers
+    url: https://www.batut.org.rs
+    owners: [batut]
+    audience: [G2G]
+    does:
+      sr: Хоспитализације, рођења и смрти, дијабетес и други регистри
+      en: Hospitalisations, births and deaths, diabetes and other registers
+    built_by:
+      sr: Батут сопственим снагама
+      en: Batut in-house
+    status:
+      sr: У раду (према ревизији из 2021)
+      en: Live (at the 2021 audit)
+    sources:
+      - https://www.dri.rs/storage/upload/documents/revision/2021/2020-1-SV%20Informaciona%20bezbednost%20u%20zdravstvenim%20informacionim%20sistemima.pdf
+
+  - id: vakcinacija
+    name:
+      sr: Портал за вакцинацију
+      en: Vaccination portal
+    url: https://vakcinacija.gov.rs
+    owners: [ite, batut]
+    audience: [G2C, G2G]
+    does:
+      sr: Пријава за вакцинацију против ковида и праћење бочица
+      en: COVID vaccination sign-up and vial tracking
+    built_by:
+      sr: ИТЕ
+      en: ITE
+    status:
+      sr: Тренутно стање није познато
+      en: Status unknown
+    confidence: partial
+    sources:
+      - https://www.danas.rs/vesti/drustvo/mihajlo-jovanovic-prati-se-svaka-bocica-vakcine-od-trenutka-ulaska-u-srbiju-do-trenutka-davanja/
+
+  - id: alims
+    name:
+      sr: Системи АЛИМС-а
+      en: ALIMS systems
+    owners: [alims]
+    audience: [G2B]
+    does:
+      sr: Регистар лекова, портал за медицинска средства, е-услуге за компаније (еИД и ConsentID)
+      en: Medicines register, medical-device portal, company e-services (eID and ConsentID)
+    built_by:
+      sr: Није утврђено
+      en: Unknown
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://www.ite.gov.rs/tekst/en/18/medicines-and-medical-devices-agency-of-serbia.php
+
+  - id: hospital-systems
+    name:
+      sr: Информациони системи болница и домова здравља
+      en: Hospital and health-centre systems
+    owners: [health-institutions]
+    audience: [G2G]
+    does:
+      sr: Локални клинички системи повезани са ИЗИС-ом
+      en: Local clinical systems connected to IZIS
+    built_by:
+      sr: Heliant, BitImpeks, ZIPsoft, Medis.NET
+      en: Heliant, BitImpeks, ZIPsoft, Medis.NET
+    vendors: [Heliant, BitImpeks, ZIPsoft, Medis.NET]
+    status:
+      sr: У раду. Препорука — поставити стандарде, не градити поново
+      en: Live. Set standards; don't rebuild
+    sources:
+      - https://www.dri.rs/storage/upload/documents/revision/2021/2020-1-SV%20Informaciona%20bezbednost%20u%20zdravstvenim%20informacionim%20sistemima.pdf

@@ -1,0 +1,171 @@
+# Transparency, anti-corruption and fact-checking. Schema: research/unofficial/README.md
+order: 40
+as_of: 2026-12-23
+category:
+  sr: Транспарентност и антикорупција
+  en: Transparency and anti-corruption
+note:
+  sr: Највећи део посла је долажење до података. Портал јавних набавки нема масовну претрагу ни преузимање, а имовину функционера новинари сакупљају ручно. Алати често нестају када се заврши грант.
+  en: Most of the work is getting the data. The public procurement portal has no bulk search or download, and journalists compile officials' assets by hand. Tools often die when their grant ends.
+
+projects:
+  - id: integrity-watch
+    name:
+      sr: Integrity Watch Србија
+      en: Integrity Watch Serbia
+    url: https://integritywatchserbia.org.rs
+    made_by: {sr: Транспарентност Србија, en: Transparentnost Srbija}
+    maker_kind: ngo
+    kind: database
+    does:
+      sr: Уговори из јавних набавки од 2021. са претрагом и преузимањем; фирме функционера; ЕКСПО 2027.
+      en: Searchable, downloadable public-procurement contracts since 2021; officials' firms; EXPO 2027
+    relation: watchdog
+    relates_to: [procurement-portal]
+    active: true
+    status:
+      sr: Покретање објављено 26. маја 2026; ⚠ упутство помиње лиценцу MIT, репозиторијум није пронађен
+      en: Launch reported 26 May 2026; ⚠ the manual cites MIT, no repository found
+    funding:
+      sr: Пројекат ЕУ (завршен у фебруару 2026)
+      en: EU project (ended Feb 2026)
+    sources:
+      - https://integritywatchserbia.org.rs
+      - vreme.com, 26. 5. 2026.
+
+  - id: krik-property
+    name:
+      sr: База имовине политичара
+      en: Politicians' Property Database
+    url: https://imovinapoliticara.krik.rs
+    made_by: {sr: КРИК, en: KRIK}
+    maker_kind: media
+    kind: database
+    does:
+      sr: "88 профила: имовина, фирме, кредити, бесправна градња, приходи; извори података нису потврђени"
+      en: "88 profiles: property, firms, loans, illegal construction, income; data sources not confirmed"
+    relation: watchdog
+    open_source: false
+    active: true
+    status:
+      sr: Најновије ажурирање профила 6. маја 2026.
+      en: Newest profile update 6 May 2026
+    funding:
+      sr: Донације читалаца
+      en: Reader donations
+    sources:
+      - https://imovinapoliticara.krik.rs
+
+  - id: cins-databases
+    name:
+      sr: Базе података ЦИНС-а
+      en: CINS databases
+    url: https://www.cins.rs/baze-podataka
+    made_by: {sr: ЦИНС, en: CINS}
+    maker_kind: media
+    kind: database
+    does:
+      sr: Новац странака, трошкови посланика, поступци против функционера, одузета имовина
+      en: Party money, MPs' costs, cases against officials, seized assets
+    relation: watchdog
+    relates_to: [acas-systems]
+    open_source: false
+    active: unknown
+    status:
+      sr: Најновија база од 3. децембра 2024.
+      en: Newest database 3 Dec 2024
+    sources:
+      - https://www.cins.rs/baze-podataka
+
+  - id: birn-databases
+    name:
+      sr: БИРН — База о јавним конкурсима и Јавно
+      en: BIRN – Public grants database and Javno
+    url: https://birn.rs/baza-o-javnim-konkursima
+    made_by: {sr: "БИРН Србија, Грађанске иницијативе и 16 локалних удружења", en: "BIRN Serbia, Građanske inicijative and 16 local CSOs"}
+    maker_kind: media
+    kind: database
+    does:
+      sr: Општински конкурси за доделу средстава; Јавно (2013) — подаци о јавној потрошњи
+      en: Municipal grant competitions; Javno (2013) – public-spending data
+    relation: watchdog
+    open_source: false
+    active: true
+    status:
+      sr: База конкурса покренута у мају 2025; Јавно неактивно, преусмерава на БИРН
+      en: Grants database launched May 2025; Javno inactive, redirects to BIRN
+    funding:
+      sr: Јавно — Британска амбасада, IREX
+      en: Javno – British Embassy, IREX
+    sources:
+      - https://birn.eu.com/?p=4112
+      - anem.org.rs
+
+  - id: pistaljka
+    name:
+      sr: Пиштаљка
+      en: Pištaljka (Whistle)
+    url: https://pistaljka.rs
+    made_by: {sr: Удружење Еутопија, en: Udruženje Eutopija}
+    maker_kind: ngo
+    kind: platform
+    does:
+      sr: Пријаве узбуњивача, истраживања и бесплатна правна помоћ (од 2010)
+      en: Whistleblower tips, investigations and free legal aid (since 2010)
+    relation: fills-gap
+    open_source: false
+    active: true
+    status:
+      sr: Објаве до 23. децембра 2026.
+      en: Posts up to 23 Dec 2026
+    sources:
+      - https://pistaljka.rs
+      - whistleblowingnetwork.org
+
+  - id: fact-checkers
+    name:
+      sr: Истиномер, Раскринкавање, FakeNews Трагач
+      en: Istinomer, Raskrikavanje, FakeNews Tragač (fact-checkers)
+    url: https://www.istinomer.rs
+    made_by: {sr: "ЦРТА (2009), КРИК, Новосадска новинарска школа (2017)", en: "CRTA (2009), KRIK, Novosadska novinarska škola (2017)"}
+    maker_kind: media
+    kind: platform
+    does:
+      sr: Провера тачности изјава политичара и медијских објава
+      en: Fact-check politicians and the media
+    relation: watchdog
+    open_source: false
+    active: true
+    status:
+      sr: Објаве 21, 16. и 22. децембра 2026.
+      en: Posts 21, 16 and 22 Dec 2026
+    funding:
+      sr: FakeNews Трагач — NED
+      en: FakeNews Tragač – NED
+    sources:
+      - https://www.istinomer.rs
+      - https://www.raskrikavanje.rs
+      - https://www.fakenews.rs
+
+  - id: otvorena-vrata-pravosudja
+    name:
+      sr: Отворена врата правосуђа
+      en: Otvorena vrata pravosuđa (Open Doors of Justice)
+    url: https://otvorenavratapravosudja.rs
+    made_by: {sr: Коалиција коју предводи YUCOM, en: YUCOM-led coalition}
+    maker_kind: ngo
+    kind: platform
+    does:
+      sr: Налази надлежни суд за сваку општину; извештаји о правосуђу
+      en: Finds the competent court for each municipality; reports on the judiciary
+    relation: complements
+    relates_to: [court-portals]
+    active: true
+    status:
+      sr: Објаве до 21. децембра 2026.
+      en: Posts up to 21 Dec 2026
+    funding:
+      sr: USAID
+      en: USAID
+    sources:
+      - https://otvorenavratapravosudja.rs

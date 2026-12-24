@@ -1,0 +1,161 @@
+# Tier 2: business, property, construction. Schema: research/systems/README.md
+tier: 2
+order: 22
+as_of: 2026-12-22
+sector:
+  sr: Привреда, непокретности, грађевинарство
+  en: Business, property, construction
+
+systems:
+  - id: apr-registers
+    name:
+      sr: Регистри АПР-а и еРегистрација
+      en: SBRA registers + eRegistracija
+    url: https://www.apr.gov.rs
+    owners: [apr]
+    audience: [G2B, G2C, G2G]
+    does:
+      sr: Регистри привредних субјеката, финансијских извештаја, залоге, стварних власника, удружења, медија и други
+      en: Business, financial-statement, pledge, beneficial-owner, association, media and other registers
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду; пријава само преко еИД од 15. маја 2026; Регистар медија електронски од 8. октобра 2026.
+      en: Live; eID-only login since 15 May 2026; Media Register e-filing since 8 Oct 2026
+    sources:
+      - https://biznis.kurir.rs/info-biz/9994223/Decenija-digitalizacije-APR-uvodi-nove-eUsluge
+      - https://rsjp.gov.rs/en/news/new-digital-service-in-the-media-register-handover-of-services-between-the-sbra-and-the-pps-completed/
+
+  - id: ceop
+    name:
+      sr: ЦЕОП / еДозволе (електронске грађевинске дозволе)
+      en: CEOP / eDozvole (e-building permits)
+    owners: [apr]
+    owner_note:
+      sr: за МГСИ
+      en: for MoCTI
+    audience: [G2B, G2C, G2G]
+    does:
+      sr: Обједињена процедура за дозволе; повезано око 1.200 институција
+      en: Integrated permit procedure; about 1,200 institutions connected
+    built_by:
+      sr: Софтвер из регионалног пројекта за е-дозволе; увођење подржали USAID и ЕУ ПРОГРЕС (преко НАЛЕД-а)
+      en: Software from a regional e-permits project; USAID and EU PROGRES (via NALED) supported the rollout
+    vendors: [NALED]
+    status:
+      sr: У раду од 1. јануара 2016.
+      en: Live since 1 Jan 2016
+    sources:
+      - https://www.apr.gov.rs/registers/construction-permits/about-central-records-.1671.html
+
+  - id: cadastre
+    name:
+      sr: Информациони систем катастра и еКатастар
+      en: Cadastre information system + eKatastar
+    url: https://katastar.rgz.gov.rs
+    owners: [rgz]
+    audience: [G2B, G2C, G2G]
+    does:
+      sr: Катастар непокретности и јавни увид
+      en: Real-estate cadastre and public view
+    built_by:
+      sr: РГЗ сопственим снагама; зајмови Светске банке (36,5 + 21 милион евра)
+      en: RGZ in-house; World Bank loans (€36.5M + €21M)
+    status:
+      sr: Београд 2023, затим увођење у целој земљи
+      en: Belgrade 2023, then national rollout
+    sources:
+      - https://biznis.rs/vesti/srbija/rgz-razvio-i-implementirao-najmoderniju-tehnolosku-platformu-za-katastar-na-svetu/
+
+  - id: esalter
+    name:
+      sr: еШалтер РГЗ-а
+      en: RGZ eŠalter
+    owners: [rgz]
+    audience: [G2B, G2G]
+    does:
+      sr: Електронско подношење за јавне бележнике, геодете, адвокате, Пореску управу и комунална предузећа
+      en: E-filing for notaries, surveyors, lawyers, the Tax Administration and utilities
+    built_by:
+      sr: РГЗ
+      en: RGZ
+    status:
+      sr: У раду од јула 2018.
+      en: Live since July 2018
+    sources:
+      - https://biznis.kurir.rs/info-biz/2867089/modernizacija-e-salter-prvi-put-u-rgz
+
+  - id: geosrbija
+    name:
+      sr: ГеоСрбија (национални геопортал)
+      en: GeoSrbija (national geoportal)
+    url: https://geosrbija.rs
+    owners: [rgz]
+    audience: [G2B, G2C, G2G]
+    does:
+      sr: Више од 335 скупова просторних података и 44 сервиса
+      en: 335+ spatial datasets and 44 services
+    built_by:
+      sr: РГЗ, уз дугогодишњу подршку норвешке картографске агенције (Kartverket)
+      en: RGZ, with long-running support from Norway's mapping agency (Kartverket)
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://rgz.gov.rs/en-geo-srbija
+
+  - id: rgz-registers
+    name:
+      sr: Адресни регистар („Моја адреса”), катастар водова, регистар цена
+      en: Address register (Moja adresa), utilities cadastre, price register
+    url: https://mojaadresa.geosrbija.rs
+    owners: [rgz]
+    audience: [G2B, G2C, G2G]
+    does:
+      sr: Улице и кућни бројеви; инфраструктурне мреже; цене у промету непокретности и масовна процена
+      en: Street addresses; utility networks; real-estate sale prices and mass valuation
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://www.rgz.gov.rs/address-regisrer
+
+  - id: bankruptcy-supervision
+    name:
+      sr: Систем за стечајне предмете и надзор над стечајним управницима
+      en: Bankruptcy case + trustee-supervision system
+    owners: [ite, alsu]
+    audience: [G2B, G2G]
+    does:
+      sr: Вођење предмета, електронско извештавање, аутоматско означавање неправилности
+      en: Case management, e-reporting, automatic irregularity flags
+    built_by:
+      sr: Извођач није наведен; биће смештен у Крагујевцу
+      en: Vendor not stated; to be hosted in Kragujevac
+    status:
+      sr: У развоју (протокол од 24. септембра 2026)
+      en: In development (protocol of 24 Sep 2026)
+    sources:
+      - https://ite.gov.rs/vest/12904
+
+  - id: crep
+    name:
+      sr: ЦРЕП (регистар енергетских пасоша)
+      en: CREP (energy-passport register)
+    owners: [mgsi]
+    audience: [G2B]
+    does:
+      sr: Регистар енергетских пасоша зграда
+      en: Register of building energy certificates
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://www.energetskiportal.com/?p=210651

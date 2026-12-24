@@ -1,0 +1,179 @@
+# eID card readers and electronic signing. Schema: research/unofficial/README.md
+order: 50
+as_of: 2026-12-23
+category:
+  sr: Читачи личне карте и електронско потписивање
+  en: eID card readers and electronic signing
+note:
+  sr: Више од десет независних алата поново открива исте протоколе (чип личне карте, PURS SmartBox, сервис РФЗО-а), јер држава не објављује спецификације и званично подржава углавном Windows.
+  en: More than ten independent tools re-derive the same protocols (the ID-card chip, PURS SmartBox, the RFZO service), because the state publishes no specifications and officially supports mostly Windows.
+
+projects:
+  - id: bas-celik
+    name:
+      sr: Баш Челик
+      en: Baš Čelik
+    url: https://github.com/ubavic/bas-celik
+    made_by: ubavic
+    maker_kind: individual
+    kind: app
+    does:
+      sr: Чита личну карту, саобраћајну дозволу и здравствену картицу; извоз у PDF/XLSX, промена PIN-а, емулација SmartBox-а за еПорезе, провера осигурања преко сервиса РФЗО-а
+      en: Reads ID, vehicle-registration and health cards; PDF/XLSX export, PIN change, SmartBox emulation for ePorezi, insurance check via an RFZO web service
+    relation: alternative
+    relates_to: [eid-card, eporezi, rfzo]
+    open_source:
+      repo: https://github.com/ubavic/bas-celik
+      license: MIT
+    active: true
+    status:
+      sr: Верзија 2.9.0, 6. децембар 2026.
+      en: v2.9.0, 6 Dec 2026
+    sources:
+      - https://github.com/ubavic/bas-celik
+      - https://e-documents.ubavic.rs
+
+  - id: srb-id-pkcs11
+    name:
+      sr: srb-id-pkcs11
+      en: srb-id-pkcs11
+    url: https://github.com/ubavic/srb-id-pkcs11
+    made_by: ubavic
+    maker_kind: individual
+    kind: library
+    does:
+      sr: PKCS#11 модул за личне карте МУП-а и картице Привредне коморе — пријава и потписивање на Linux-у и macOS-у
+      en: PKCS#11 module for MUP ID cards and Chamber of Commerce cards — login and signing on Linux and macOS
+    relation: alternative
+    relates_to: [eid-card, eid, eporezi]
+    open_source:
+      repo: https://github.com/ubavic/srb-id-pkcs11
+      license: Unlicense
+    active: true
+    status:
+      sr: Последња измена 28. новембра 2026.
+      en: Last change 28 Nov 2026
+    sources:
+      - https://github.com/ubavic/srb-id-pkcs11
+
+  - id: librescrs
+    name:
+      sr: LibreCelik / LibreMiddleware (LibreSCRS)
+      en: LibreCelik / LibreMiddleware (LibreSCRS)
+    url: https://librescrs.github.io/about
+    made_by: LibreSCRS
+    maker_kind: community
+    kind: library
+    does:
+      sr: Читач и middleware за личну карту, саобраћајну, здравствену картицу и картице ПКС; драјвер за српску личну карту прихваћен у OpenSC 13. априла 2026.
+      en: Reader and middleware for ID, vehicle, health and Chamber of Commerce cards; its Serbian eID driver was merged into OpenSC on 13 Apr 2026
+    relation: alternative
+    relates_to: [eid-card, rfzo]
+    open_source:
+      repo: https://github.com/LibreSCRS
+      license: GPL-3.0 / LGPL-2.1
+    active: true
+    status:
+      sr: Верзија 4.2.0 (мај 2026); измене до 23. децембра 2026; OpenSC драјвер још није у нумерисаном издању
+      en: v4.2.0 (May 2026); changes up to 23 Dec 2026; the OpenSC driver is not in a numbered release yet
+    funding:
+      sr: Донације (Open Source Collective)
+      en: Donations (Open Source Collective)
+    sources:
+      - https://librescrs.github.io/about
+      - https://github.com/OpenSC/OpenSC/pull/3595
+
+  - id: super-celik
+    name:
+      sr: Супер Челик
+      en: Super Čelik
+    url: https://github.com/peregond/SuperCelik
+    made_by: peregond
+    maker_kind: individual
+    kind: app
+    does:
+      sr: Једна апликација уместо Челика, TrustEdgeID-ја и читача саобраћајне и здравствене картице; iOS, macOS, Android, Windows и Linux (бета)
+      en: One app in place of Čelik, TrustEdgeID and the vehicle-card and RFZO readers; iOS, macOS, Android, Windows and Linux (beta)
+    relation: alternative
+    relates_to: [eid-card, rfzo]
+    open_source:
+      repo: https://github.com/peregond/SuperCelik
+      license: MIT
+    active: true
+    status:
+      sr: Покренут 9. новембра 2026.
+      en: Created 9 Nov 2026
+    sources:
+      - https://github.com/peregond/SuperCelik
+
+  - id: ekarta
+    name:
+      sr: еКарта
+      en: eKarta
+    url: https://github.com/vladbabic/ekarta
+    made_by: vladbabic
+    maker_kind: individual
+    kind: app
+    does:
+      sr: macOS проширење за пријаву личном картом на еУправу, еИД и еПорезе у било ком прегледачу; поново имплементира WebSocket протокол PURS SmartBox-а
+      en: macOS token extension for ID-card login to eUprava, eID and ePorezi in any browser; re-implements the PURS SmartBox WebSocket protocol
+    relation: alternative
+    relates_to: [eid, eporezi, euprava]
+    open_source:
+      repo: https://github.com/vladbabic/ekarta
+      license: MIT
+    active: true
+    status:
+      sr: Покренут 17. децембра 2026.
+      en: Created 17 Dec 2026
+    sources:
+      - https://github.com/vladbabic/ekarta
+
+  - id: other-eid-tools
+    name:
+      sr: Остали алати за личну карту и потписивање
+      en: Other eID and signing tools
+    url: https://github.com/grakic/jfreesteel
+    made_by: grakic, neman, semyon2105, vlazic, nenadvulic, zastrixarundell
+    maker_kind: individual
+    kind: library
+    does:
+      sr: Читачи у Javi и .NET-у, Swift библиотеке за личну и саобраћајну, отворени потписивач образаца за еПорезе, закрпа да званични Linux SmartBox прихвати личну карту, NexU за АПР као Flatpak
+      en: Java and .NET readers, Swift kits for ID and vehicle cards, an open signer for ePorezi forms, a patch so the official Linux SmartBox accepts the ID card, NexU for SBRA as a Flatpak
+    relation: alternative
+    relates_to: [eid-card, eporezi, apr-registers]
+    open_source:
+      license: {sr: углавном MIT, en: mostly MIT}
+    active: true
+    status:
+      sr: Активни у 2026, осим jevrc (библиотека за саобраћајну, 2017)
+      en: Active in 2026, except jevrc (vehicle-card library, 2017)
+    sources:
+      - https://github.com/grakic/jfreesteel
+      - https://github.com/neman/BashChelik
+      - https://github.com/semyon2105/epoxy
+      - https://github.com/vlazic/smartbox-licna-karta
+      - https://github.com/zastrixarundell/apr.gov.rs.Nexu
+
+  - id: openserbianeid
+    name:
+      sr: OpenSerbianEID
+      en: OpenSerbianEID
+    url: https://github.com/OpenSerbianEID
+    made_by: OpenSerbianEID
+    maker_kind: community
+    kind: tool
+    does:
+      sr: Апликација за еПорезе прилагођена за macOS и Linux; закрпљен CROSO Security Tray за macOS
+      en: ePorezi app modified for macOS and Linux; CROSO Security Tray patched for macOS
+    relation: alternative
+    relates_to: [eporezi, croso]
+    open_source:
+      repo: https://github.com/OpenSerbianEID
+      license: {sr: без лиценце, en: no licence}
+    active: false
+    status:
+      sr: Последње измене јун 2024. и мај 2021.
+      en: Last changes June 2024 and May 2021
+    sources:
+      - https://github.com/OpenSerbianEID

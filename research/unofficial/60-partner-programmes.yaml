@@ -1,0 +1,199 @@
+# Donor and partner programmes that build digital public services or capacity. Schema: research/unofficial/README.md
+order: 60
+as_of: 2026-12-23
+category:
+  sr: Програми донатора и партнера
+  en: Donor and partner programmes
+note:
+  sr: Донатори плаћају обуку, дизајн услуга и инфраструктуру, а не одржавање. Ниједан пронађени програм не финансира алате отвореног кода на које се грађани ослањају, нити тим унутар државе који би их водио.
+  en: Donors pay for training, service design and infrastructure, not upkeep. No programme found funds the open-source tools citizens rely on, or a team inside government to own them.
+
+projects:
+  - id: design-hub
+    name:
+      sr: Хаб за дизајн дигиталних услуга „Да кликнемо са грађанима”
+      en: Digital Service Design Hub ("Da kliknemo sa građanima")
+    url: https://www.undp.org/serbia/projects/digital-service-design-hub
+    made_by: {sr: "UNDP, UNICEF, FAO и ITU, са Владом Србије", en: "UNDP, UNICEF, FAO and ITU, with the Government of Serbia"}
+    maker_kind: intl
+    kind: programme
+    does:
+      sr: Редизајн дигиталних услуга по мери грађана и ⚠ градња кључних капацитета државе
+      en: Citizen-centred redesign of digital services and ⚠ a stream that builds core government capabilities
+    relation: builds-capacity
+    relates_to: [euprava, eagrar]
+    active: true
+    status:
+      sr: Септембар 2024 – септембар 2027.
+      en: Sep 2024 – Sep 2027
+    funding:
+      sr: Joint SDG Fund 2,5 милиона долара + 0,735 милиона суфинансирања
+      en: Joint SDG Fund US$2.5M + US$0.735M co-funding
+    confidence: partial
+    sources:
+      - https://www.undp.org/serbia/projects/digital-service-design-hub
+      - https://jointsdgfund.org/es/node/1959
+      - https://www.undp.org/sr/node/491231
+
+  - id: euprava-za-sve
+    name:
+      sr: еУправа за све
+      en: eUprava za sve (eGovernment for All)
+    url: https://naled.rs/projekti-euprava-za-sve-10931
+    made_by: {sr: "ИТЕ, НАЛЕД и МДУЛС, уз подршку UNDP-а", en: "ITE, NALED and MDULS, with UNDP support"}
+    maker_kind: ngo
+    kind: programme
+    does:
+      sr: Менторство, обука и процена услуга за 10 локалних самоуправа; страница не помиње софтвер
+      en: Mentoring, training and service assessments for 10 local governments; the page mentions no software
+    relation: builds-capacity
+    relates_to: [euprava, ezup, esanduce]
+    active: false
+    status:
+      sr: Завршен — јул 2025 – јун 2026, завршна конференција 17. јуна 2026.
+      en: Finished — July 2025 – June 2026, final conference 17 June 2026
+    funding:
+      sr: UNDP, пројекат „Србија на дохват руке”, друга фаза; износ није објављен
+      en: UNDP "Srbija na dohvat ruke" Phase 2; amount not published
+    sources:
+      - https://naled.rs/projekti-euprava-za-sve-10931
+      - https://www.undp.org/node/529741
+      - https://www.undp.org/sr/node/551956
+
+  - id: support-centre
+    name:
+      sr: Центар за подршку дигиталној трансформацији јавне управе
+      en: Support Centre for Digital Transformation of Public Administration
+    url: https://www.undp.org/sr/node/568656
+    made_by: {sr: "ИТЕ, UNDP и НАЛЕД", en: "ITE, UNDP and NALED"}
+    maker_kind: intl
+    kind: programme
+    does:
+      sr: Платформа у Дому еУправе за сарадњу јавног и приватног сектора и заједнички развој и тестирање; акциони план обухвата електронско плаћање такси, нове услуге еУправе, еБоловање за породиљско одсуство
+      en: Platform in the House of eGovernment for public–private work and joint development and testing; its action plan covers e-payment of fees, new eUprava services, eBolovanje for maternity leave
+    relation: builds-capacity
+    relates_to: [euprava, eplati, ebolovanje]
+    active: true
+    status:
+      sr: Јавни позив до 19. фебруара 2026; акциони план представљен у августу 2026.
+      en: Public call closed 19 Feb 2026; action plan presented Aug 2026
+    funding:
+      sr: Није објављено
+      en: Not published
+    sources:
+      - https://www.undp.org/sr/node/568656
+      - https://biznis.rs/vesti/srbija/saradnja-euprave-naled-i-undp-kroz-centar-za-podrsku-digitalnoj-transformaciji-javne-uprave/
+      - https://naled.rs/en/vest-kancelarija-za-it-i-eupravu-i-centar-za-podrsku-digitalnoj-transformaciji-javne-uprave-u-sluzbi-gradjana-i-privrede-12502
+
+  - id: cyber-district
+    name:
+      sr: Сајбер дистрикт
+      en: Cyber District ("Sajber distrikt")
+    url: https://www.undp.org/serbia/news/public-call-participation-implementation-cyber-district
+    made_by: {sr: ИТЕ и UNDP, en: ITE with UNDP}
+    maker_kind: intl
+    kind: programme
+    does:
+      sr: Простор у Дому еУправе за рад на сајбер безбедности и вештачкој интелигенцији
+      en: Space in the House of eGovernment for cybersecurity and AI work
+    relation: builds-capacity
+    relates_to: [gov-cert]
+    active: unknown
+    status:
+      sr: Позиви октобар–новембар 2025; почетак рада није пронађен
+      en: Calls Oct–Nov 2025; no launch found
+    confidence: partial
+    sources:
+      - https://www.undp.org/serbia/news/public-call-participation-implementation-cyber-district
+
+  - id: edge
+    name:
+      sr: EDGE (зајам Светске банке)
+      en: EDGE (World Bank loan P164824)
+    url: https://ite.gov.rs/tekst/en/312/edge.php
+    made_by: {sr: Светска банка; спроводи ИТЕ, en: World Bank; ITE implements}
+    maker_kind: intl
+    kind: programme
+    does:
+      sr: Проширење дата центра, платформа за интероперабилност, метарегистар, CERT/SOC, 30 е-услуга, доказ концепта за дигитални новчаник
+      en: Data-centre expansion, interoperability platform, meta-registry, CERT/SOC, 30 e-services, eWallet proof of concept
+    relation: builds-capacity
+    relates_to: [state-data-centre, service-bus, gov-cert, digital-wallet, euprava]
+    active: false
+    status:
+      sr: 2019–2024; набавке до марта 2026.
+      en: 2019–2024; procurement to March 2026
+    funding:
+      sr: Зајам од 50 милиона долара + 5 милиона из буџета Србије
+      en: US$50M loan + US$5M from Serbia
+    sources:
+      - https://ite.gov.rs/tekst/en/312/edge.php
+
+  - id: servis
+    name:
+      sr: SERVIS (предложени зајам Светске банке)
+      en: SERVIS (proposed World Bank loan)
+    url: https://ite.gov.rs/tekst/en/1522/servis-project.php
+    made_by: {sr: ИТЕ и Светска банка, en: ITE and the World Bank}
+    maker_kind: intl
+    kind: programme
+    does:
+      sr: Дигитални новчаник усклађен са EUDI, државни облак (G-Cloud), сајбер безбедност, услуге уз вештачку интелигенцију
+      en: Digital wallet aligned with EUDI, G-Cloud, cybersecurity, AI-enabled services
+    relation: builds-capacity
+    relates_to: [digital-wallet, eid, euprava, state-data-centre]
+    active: unknown
+    status:
+      sr: Предложен; према ИТЕ одобрење очекивано у августу 2026, спровођење до септембра 2031; спољни извор наводи други датум
+      en: Proposed; per ITE, approval expected Aug 2026, implementation to Sep 2031; a third-party tracker gives a different date
+    funding:
+      sr: 59 милиона долара (само према спољном извору)
+      en: US$59M (per a third-party tracker only)
+    confidence: partial
+    sources:
+      - https://ite.gov.rs/tekst/en/1522/servis-project.php
+      - ewsdata.rightsindevelopment.org
+
+  - id: digit
+    name:
+      sr: DIGIT
+      en: DIGIT (Democratic Innovation for Governance, Inclusion and Transparency)
+    url: https://naled.rs/en/projekti-digit-democratic-innovation-for-governance-inclusion-and-transparency-11626
+    made_by: {sr: НАЛЕД са три локална удружења, en: NALED with three local NGOs}
+    maker_kind: ngo
+    kind: programme
+    does:
+      sr: Обука грађана, локални информативни центри, истраживање задовољства е-услугама; без софтвера
+      en: Citizen training, local information centres, e-service satisfaction survey; no software
+    relation: builds-capacity
+    relates_to: [euprava]
+    active: true
+    status:
+      sr: Фебруар 2026 – фебруар 2029.
+      en: Feb 2026 – Feb 2029
+    funding:
+      sr: Делегација ЕУ; 250.000 евра у подгрантовима
+      en: EU Delegation; €250k in sub-grants
+    sources:
+      - https://naled.rs/en/projekti-digit-democratic-innovation-for-governance-inclusion-and-transparency-11626
+
+  - id: open-data-challenges
+    name:
+      sr: Изазови и хакатони за отворене податке
+      en: Open-data challenges and hackathons
+    url: https://www.undp.org/sr/node/106916
+    made_by: {sr: "ИТЕ и UNDP; Светска банка, британски Good Governance Fund, ReSPA", en: "ITE and UNDP; World Bank, UK Good Governance Fund, ReSPA"}
+    maker_kind: intl
+    kind: programme
+    does:
+      sr: Државни хакатон (2018); грантови за прототипове до 10.000 долара (2019); регионални изазов са наградним фондом од 19.000 долара (2024)
+      en: State hackathon (2018); prototype grants of up to US$10k (2019); regional challenge with a US$19k prize pool (2024)
+    relation: builds-capacity
+    relates_to: [open-data]
+    active: false
+    status:
+      sr: Ништа после 2024. није пронађено
+      en: Nothing found after 2024
+    confidence: partial
+    sources:
+      - https://www.undp.org/sr/node/106916

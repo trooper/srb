@@ -1,0 +1,149 @@
+# Open data reuse, laws in machine-readable form, unofficial clients. Schema: research/unofficial/README.md
+order: 54
+as_of: 2026-12-23
+category:
+  sr: Поновна употреба отворених података и незванични клијенти
+  en: Open data reuse and unofficial clients
+note:
+  sr: Подаци које држава мора да објави (на пример ценовници трговаца) користе се у року од неколико недеља. Остало се преузима са сајтова (scraping).
+  en: Data the state must publish (for example retailers' price lists) gets reused within weeks. The rest gets scraped.
+
+projects:
+  - id: price-apps
+    name:
+      sr: Талас апликација за поређење цена (Popuste, eCenovnik, Javljamo, Cenogram, SabaCena и друге)
+      en: Price-comparison wave (Popuste, eCenovnik, Javljamo, Cenogram, SabaCena and others)
+    url: https://data.gov.rs/sr/reuses
+    made_by: {sr: RiftCode и други, en: RiftCode and others}
+    maker_kind: company
+    kind: app
+    does:
+      sr: Поређење цена намирница по трговинским ланцима, из 41 скупа ценовника које трговци по прописима објављују на data.gov.rs (од октобра 2025)
+      en: Compare grocery prices across chains, from the 41 retailer price-list datasets the state requires on data.gov.rs (from Oct 2025)
+    relation: uses-data
+    relates_to: [open-data]
+    open_source: false
+    active: true
+    status:
+      sr: Најмање 11 апликација регистровано од августа до децембра 2026.
+      en: At least 11 apps registered Aug–Dec 2026
+    sources:
+      - https://data.gov.rs/sr/reuses
+
+  - id: data-gov-reuse
+    name:
+      sr: Остала поновна употреба data.gov.rs (Vizuelni admin, saobracajke.net, pravno.rs)
+      en: Other data.gov.rs reuse (Vizuelni admin, saobracajke.net, pravno.rs)
+    url: https://acailic.github.io/vizuelni-admin
+    made_by: {sr: acailic и други, en: acailic and others}
+    maker_kind: individual
+    kind: platform
+    does:
+      sr: Визуелизације података са data.gov.rs; мапе саобраћајних незгода из података МУП-а; претрага привредних субјеката преко API-ја АПР-а
+      en: Dashboards over data.gov.rs; traffic-accident maps from MUP data; company search via the SBRA register API
+    relation: uses-data
+    relates_to: [open-data, apr-registers]
+    open_source:
+      license: MIT (vizuelni-admin)
+    active: true
+    status:
+      sr: Активно у 2026; на data.gov.rs укупно 106 пријављених примена
+      en: Active in 2026; data.gov.rs lists 106 reuses in all
+    sources:
+      - https://data.gov.rs/sr/reuses
+      - https://acailic.github.io/vizuelni-admin
+
+  - id: covid-data
+    name:
+      sr: Репозиторијуми са подацима о ковиду
+      en: COVID data repositories
+    url: https://github.com/igr/c19json
+    made_by: igr, aleksandar-jovicic, dusansimic
+    maker_kind: individual
+    kind: dataset
+    does:
+      sr: Машински читљиве копије званичних података о ковиду (covid19.rs, covid19.data.gov.rs, Батут)
+      en: Machine-readable copies of the official COVID figures (covid19.rs, covid19.data.gov.rs, Batut)
+    relation: uses-data
+    relates_to: [open-data]
+    open_source:
+      repo: https://github.com/igr/c19json
+      license: BSD-2, CC0, MIT
+    active: false
+    status:
+      sr: Последње измене 2021, 2024. и 2020.
+      en: Last changes 2021, 2024 and 2020
+    sources:
+      - https://github.com/igr/c19json
+      - https://github.com/aleksandar-jovicic/COVID19-Serbia
+      - https://github.com/dusansimic/covid19-serbia-api
+
+  - id: serbia-law-git
+    name:
+      sr: Србија — историја прописа у гиту
+      en: Serbian law in git
+    url: https://github.com/lexifina/serbia-law
+    made_by: Lexifina
+    maker_kind: company
+    kind: dataset
+    does:
+      sr: 9.748 прописа и 13.507 верзија као гит историја, плус 64.387 судских одлука
+      en: 9,748 acts and 13,507 versions as git history, plus 64,387 court decisions
+    relation: uses-data
+    relates_to: [legal-database, court-portals]
+    open_source:
+      repo: https://github.com/lexifina/serbia-law
+      license: {sr: лиценца није наведена, en: licence not declared}
+    active: true
+    status:
+      sr: Измене 19. децембра 2026.
+      en: Changes 19 Dec 2026
+    sources:
+      - https://github.com/lexifina/serbia-law
+
+  - id: serbia-laws
+    name:
+      sr: serbia-laws
+      en: serbia-laws
+    url: https://github.com/peteresculley/serbia-laws
+    made_by: peteresculley
+    maker_kind: individual
+    kind: tool
+    does:
+      sr: Прави Markdown збирку прописа из службеног регистра
+      en: Builds a Markdown corpus of legislation from the official register
+    relation: uses-data
+    relates_to: [legal-database]
+    open_source:
+      repo: https://github.com/peteresculley/serbia-laws
+      license: MIT
+    active: true
+    status:
+      sr: Измене август 2026.
+      en: Changes Aug 2026
+    sources:
+      - https://github.com/peteresculley/serbia-laws
+
+  - id: esdnevnik-clients
+    name:
+      sr: Незванични клијенти за есДневник
+      en: Unofficial esDnevnik clients
+    url: https://github.com/cacafaca/EsDnevnik
+    made_by: cacafaca, ctyzc
+    maker_kind: individual
+    kind: app
+    does:
+      sr: Оцене деце у Android апликацији; обавештења преко Telegram-а
+      en: Children's grades in an Android app; Telegram alerts
+    relation: alternative
+    relates_to: [esdnevnik]
+    open_source:
+      repo: https://github.com/cacafaca/EsDnevnik
+      license: {sr: без лиценце, en: no licence}
+    active: true
+    status:
+      sr: Измене новембар 2024. и децембар 2026.
+      en: Changes Nov 2024 and Dec 2026
+    sources:
+      - https://github.com/cacafaca/EsDnevnik
+      - https://github.com/ctyzc/esDnevnikBot

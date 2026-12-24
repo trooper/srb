@@ -1,0 +1,248 @@
+# Tier 3: judiciary, elections, independent oversight. The department hosts and supports; it does not own.
+# Schema: research/systems/README.md
+tier: 3
+order: 30
+as_of: 2026-12-22
+sector:
+  sr: Судови, тужилаштво, избори, независни надзор
+  en: Courts, prosecution, elections, independent oversight
+
+systems:
+  - id: avp
+    name:
+      sr: АВП (управљање предметима у судовима)
+      en: AVP (court case management)
+    owners: [mpravde, courts]
+    owner_note:
+      sr: сваки суд администрира свој
+      en: each court administers its own
+    audience: [G2G]
+    does:
+      sr: Децентрализовано вођење предмета у основним, вишим и привредним судовима (2006, ColdFusion)
+      en: Decentralised case management for basic, higher and commercial courts (2006, ColdFusion)
+    built_by:
+      sr: Више фирми током година (Mega Computer Eng., E-Smart Systems, Informatika, S&T, Atos); Axians од 2025.
+      en: Several firms over the years (Mega Computer Eng., E-Smart Systems, Informatika, S&T, Atos); Axians since 2025
+    vendors: [Axians Serbia, E-Smart Systems, Informatika, Eviden (Atos)]
+    status:
+      sr: У раду, застарео
+      en: Live, legacy
+    sources:
+      - https://dri.rs/storage/newaudits/2022-1-SV%20Informacioni%20sistemi%20u%20pravosudju.pdf
+      - https://mpravde.gov.rs/storage/downloads/01KGPY3D32V1Y72TXBGFGNAQKY.pdf
+
+  - id: saps
+    name:
+      sr: САПС (централно управљање предметима)
+      en: SAPS (central case management)
+    owners: [mpravde]
+    audience: [G2G]
+    does:
+      sr: Врховни суд, Управни суд и апелациони судови; пројекат ЕУ за увођење у свих 149 судова опште надлежности
+      en: Supreme, Administrative and appellate courts; EU project to roll it out to all 149 courts of general jurisdiction
+    built_by:
+      sr: Omega Workflow Manager; одржавање Atos 2013–2022; ЕУ 11,5 милиона евра
+      en: Omega Workflow Manager; Atos maintenance 2013–22; EU €11.5M
+    vendors: [Omega, Eviden (Atos)]
+    status:
+      sr: ⚠ Завршетак увођења није потврђен
+      en: ⚠ Rollout completion unconfirmed
+    sources:
+      - https://www.omega.rs/files/SAPS-eng.pdf
+      - https://dri.rs/storage/newaudits/2022-1-SV%20Informacioni%20sistemi%20u%20pravosudju.pdf
+
+  - id: sipres
+    name:
+      sr: СИПРЕС
+      en: SIPRES
+    owners: [mpravde]
+    audience: [G2G]
+    does:
+      sr: Прекршајни судови; регистар неплаћених казни
+      en: Misdemeanour courts; register of unpaid fines
+    built_by:
+      sr: Финансирао USAID; одржавају E-Smart Systems, Informatika, Axians
+      en: USAID-funded; maintained by E-Smart Systems, Informatika, Axians
+    vendors: [E-Smart Systems, Informatika, Axians Serbia]
+    status:
+      sr: У раду од 2016.
+      en: Live since 2016
+    sources:
+      - https://dri.rs/storage/newaudits/2022-1-SV%20Informacioni%20sistemi%20u%20pravosudju.pdf
+
+  - id: pis
+    name:
+      sr: ПИС (правосудни информациони систем)
+      en: PIS (judicial data-access system)
+    owners: [mpravde]
+    audience: [G2G]
+    does:
+      sr: Судови, тужилаштва, јавни бележници и извршитељи претражују око 15 државних регистара
+      en: Courts, prosecutors, notaries and enforcement agents query about 15 state registers
+    built_by:
+      sr: Није утврђено
+      en: Unknown
+    status:
+      sr: У раду; министарство наводи уштеду од преко 7 млрд динара
+      en: Live; the ministry claims savings of over RSD 7bn
+    sources:
+      - https://dri.rs/storage/newaudits/2022-1-SV%20Informacioni%20sistemi%20u%20pravosudju.pdf
+
+  - id: esud
+    name:
+      sr: еСуд и еТабла
+      en: eSud + eTabla
+    url: https://esud.sud.rs
+    owners: [mpravde]
+    audience: [G2C, G2B]
+    does:
+      sr: Електронско подношење и увид у списе; електронска огласна табла суда
+      en: Court e-filing and case-file access; electronic notice board
+    built_by:
+      sr: Axians (уговор из 2025, 78 милиона динара, обухвата и магистралу за размену података)
+      en: Axians (2025 contract, RSD 78m, also covers the data-exchange bus)
+    vendors: [Axians Serbia]
+    status:
+      sr: У раду у Управном суду; шире увођење ⚠
+      en: Live at the Administrative Court; wider rollout ⚠
+    sources:
+      - https://mpravde.gov.rs/storage/downloads/01KGPY3D32V1Y72TXBGFGNAQKY.pdf
+
+  - id: court-portals
+    name:
+      sr: Портал судова и база судске праксе
+      en: Court portal + case-law database
+    url: https://portal.sud.rs
+    owners: [courts, supreme-court]
+    audience: [G2C]
+    does:
+      sr: Праћење предмета по броју; база судске праксе (sudskapraksa.sud.rs)
+      en: Case tracking by case number; case-law database (sudskapraksa.sud.rs)
+    built_by:
+      sr: Није утврђено
+      en: Unknown
+    status:
+      sr: У раду; претрага по имену странке уклоњена после одлуке Повереника за заштиту података
+      en: Live; search by party name removed after a data-protection commissioner ruling
+    sources:
+      - https://www.pravniportal.com/ponovo-radi-portal-sudova/
+
+  - id: sapo
+    name:
+      sr: САПО (управљање предметима у тужилаштвима)
+      en: SAPO (prosecution case management)
+    owners: [prosecution]
+    audience: [G2G]
+    does:
+      sr: Вођење предмета у 75 јавних тужилаштава
+      en: Case management for 75 prosecutors' offices
+    built_by:
+      sr: ЕУ 4,32 милиона евра; према наводима Comtrade System Integration и Prozone
+      en: EU €4.32M; reportedly Comtrade System Integration + Prozone
+    vendors_unconfirmed: [Comtrade System Integration, Prozone IT Solutions]
+    status:
+      sr: Стање није познато
+      en: Status unknown
+    confidence: partial
+    sources:
+      - https://www.euzatebe.rs/en/projects/archive/improvement-of-case-management-system-in-prosecution-and-prisons
+
+  - id: constitutional-court-efiling
+    name:
+      sr: Електронско подношење Уставном суду
+      en: Constitutional Court e-filing
+    url: https://www.ustavni.sud.rs
+    owners: [constitutional-court]
+    owner_note:
+      sr: по закону гради ИТЕ
+      en: ITE builds it, by law
+    audience: [G2C]
+    does:
+      sr: Електронске уставне жалбе и електронска достава
+      en: Electronic constitutional complaints and e-delivery
+    built_by:
+      sr: ИТЕ
+      en: ITE
+    status:
+      sr: Закон из јула 2026. (Сл. гласник 63/2026) даје рок од шест месеци, око јануара 2027; још није у раду
+      en: Law of July 2026 (Sl. glasnik 63/2026) gives six months, so about Jan 2027; not live yet
+    sources:
+      - https://www.paragraf.rs/izmene_i_dopune/10072026-zakon-o-dopunama-zakona-o-ustavnom-sudu.html
+
+  - id: voter-roll
+    name:
+      sr: Јединствени бирачки списак
+      en: Unified voter roll
+    url: https://upit.birackispisak.gov.rs
+    owners: [mduls]
+    audience: [G2C, G2G]
+    does:
+      sr: Бирачки списак и јавна претрага; преглед бирача по адреси од 15. маја 2026.
+      en: Voter register and public lookup; voters-per-address view since 15 May 2026
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://n1info.rs/vesti/biracki-spisak-adrese-izbori/
+
+  - id: voter-roll-platform
+    name:
+      sr: Платформа за проверу квалитета бирачког списка
+      en: Voter-roll quality platform
+    owners: [ite]
+    owner_note:
+      sr: за Комисију за ревизију бирачког списка
+      en: for the electoral roll revision commission
+    audience: [G2G]
+    does:
+      sr: Упоређује бирачки списак са евиденцијом пребивалишта МУП-а и матичним књигама (поклапање најмање 98% на дан 1. септембра 2026)
+      en: Matches the voter roll against MUP residence records and the civil registers (98%+ match as of 1 Sep 2026)
+    built_by:
+      sr: ИТЕ (није наведено да ли сопственим снагама)
+      en: ITE (not stated whether in-house)
+    status:
+      sr: Представљена 9. октобра 2026.
+      en: Presented 9 Oct 2026
+    sources:
+      - https://ite.gov.rs/vest/sr/12949
+
+  - id: rik-results
+    name:
+      sr: Систем за објављивање изборних резултата РИК-а
+      en: RIK election-results system
+    url: https://rik.parlament.gov.rs
+    owners: [rik]
+    audience: [G2C]
+    does:
+      sr: Објављује резултате по бирачким местима из записника које скенирају локалне комисије
+      en: Publishes results per polling station from records scanned by local commissions
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: Коришћен на ванредним изборима 25. октобра 2026; пријављен пад сајта
+      en: Used for the 25 Oct 2026 snap election; a site outage was reported
+    sources:
+      - https://www.republika.rs/vesti/politika/780003
+
+  - id: acas-systems
+    name:
+      sr: Системи за имовинске карте и финансирање кампања
+      en: Asset-declaration and campaign-finance systems
+    url: https://www.acas.rs
+    owners: [acas]
+    audience: [G2G, G2C]
+    does:
+      sr: Електронске имовинске карте функционера; нови систем за финансирање кампања (децембар 2026)
+      en: Officials' electronic asset declarations; new campaign-finance system (Dec 2026)
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://www.acas.rs/eng/news/312

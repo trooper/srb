@@ -1,0 +1,95 @@
+# Digital rights, surveillance, social algorithms and petitions. Schema: research/unofficial/README.md
+order: 41
+as_of: 2026-12-23
+category:
+  sr: Дигитална права и учешће грађана
+  en: Digital rights and participation
+
+projects:
+  - id: hiljade-kamera
+    name:
+      sr: "#хиљадекамера"
+      en: "#hiljadekamera (Thousands of Cameras)"
+    url: https://hiljade.kamera.rs
+    made_by: {sr: SHARE фондација и волонтери, en: SHARE Foundation and volunteers}
+    maker_kind: ngo
+    kind: platform
+    does:
+      sr: Волонтери су мапирали 689 камера за препознавање лица после изјаве МУП-а да њихове локације „нису ни у једном документу”; министарство је 2020. признало 346; уговори са Huawei-ем су тајни
+      en: Volunteers mapped 689 face-recognition cameras after MUP said their locations were "not in any document"; the ministry admitted 346 in 2020; the Huawei contracts are classified
+    relation: watchdog
+    relates_to: [safe-city]
+    active: false
+    status:
+      sr: Углавном неактивно; подаци из 2020.
+      en: Mostly inactive; data from 2020
+    sources:
+      - https://hiljade.kamera.rs
+      - privacyinternational.org (case 3967)
+
+  - id: share-monitoring
+    name:
+      sr: SHARE мониторинг
+      en: SHARE Monitoring
+    url: https://monitoring.labs.rs
+    made_by: {sr: SHARE фондација, en: SHARE Foundation}
+    maker_kind: ngo
+    kind: database
+    does:
+      sr: Евиденција повреда дигиталних права од 2014.
+      en: Log of digital-rights violations since 2014
+    relation: watchdog
+    open_source: false
+    active: true
+    status:
+      sr: Уноси до 18. децембра 2026.
+      en: Entries up to 18 Dec 2026
+    sources:
+      - https://monitoring.labs.rs
+
+  - id: a11-survival-simulator
+    name:
+      sr: Симулатор преживљавања
+      en: Simulator preživljavanja (Survival Simulator)
+    url: https://socijalnapomoc.rs
+    made_by: {sr: А11 — Иницијатива за економска и социјална права, en: A11 Initiative}
+    maker_kind: ngo
+    kind: platform
+    does:
+      sr: Игра у којој се живи од 12.266 динара социјалне помоћи; део борбе А11 за објављивање алгоритма Социјалне карте, који министарство и даље назива пословном тајном иако је Повереник поништио два његова одбијања
+      en: A game about living on 12,266 RSD of social assistance; part of A11's fight for the Socijalna karta algorithm, which the ministry still calls a trade secret although the Information Commissioner annulled two of its refusals
+    relation: watchdog
+    relates_to: [socijalna-karta]
+    open_source: false
+    active: true
+    status:
+      sr: Покренут 9. марта 2026.
+      en: Launched 9 March 2026
+    sources:
+      - https://socijalnapomoc.rs
+      - 021.rs, 9. 3. 2026.
+      - n1info.rs (алгоритам Социјалне карте)
+
+  - id: kreni-promeni
+    name:
+      sr: Крени-Промени петиције
+      en: Kreni-Promeni petitions
+    url: https://peticije.kreni-promeni.org
+    made_by: {sr: Крени-Промени, en: Kreni-Promeni}
+    maker_kind: movement
+    kind: platform
+    does:
+      sr: "Онлајн петиције („Чисте руке”: 91.414 потписа); незванична, упоредо са електронском иницијативом на еУправи"
+      en: "Online petitions (\"Čiste ruke\": 91,414 signatures); informal, alongside eUprava's e-initiative"
+    relation: alternative
+    relates_to: [euprava]
+    open_source: false
+    active: true
+    status:
+      sr: Активна у децембру 2026.
+      en: Active Dec 2026
+    funding:
+      sr: Донације
+      en: Donations
+    sources:
+      - https://peticije.kreni-promeni.org

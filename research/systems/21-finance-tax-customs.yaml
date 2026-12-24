@@ -1,0 +1,337 @@
+# Tier 2: finance, tax, customs, procurement. Schema: research/systems/README.md
+tier: 2
+order: 21
+as_of: 2026-12-22
+sector:
+  sr: Финансије, порези, царина, јавне набавке
+  en: Finance, tax, customs, procurement
+
+systems:
+  - id: eporezi
+    name:
+      sr: еПорези
+      en: ePorezi (tax e-filing)
+    url: https://eporezi.purs.gov.rs
+    owners: [purs]
+    audience: [G2B, G2C]
+    does:
+      sr: Електронско подношење пореских пријава и пореска картица
+      en: Tax e-filing and tax card
+    built_by:
+      sr: Модул за пријаву ППП-ПД урадили Omnilogika и Soneco (2013); остало није утврђено
+      en: Payroll-return (PPP-PD) module by Omnilogika + Soneco (2013); the rest unknown
+    vendors: [Omnilogika, Soneco]
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://www.purs.gov.rs/upload/media/2025/2/4/612669/PPPPDOpisUcitavanjaPrekoPortala01122013.pdf
+
+  - id: sitax
+    name:
+      sr: SiTAX (нови интегрисани порески систем)
+      en: SiTAX (new integrated tax system)
+    owners: [purs]
+    audience: [G2B, G2C, G2G]
+    does:
+      sr: Замењује основни порески систем, у фазама, по врстама пореза
+      en: Replaces the core tax system in phases, tax type by tax type
+    built_by:
+      sr: FAST Enterprises (САД), уговор потписан 16. децембра 2025; зајам Светске банке (TAMP)
+      en: FAST Enterprises (US), contract signed 16 Dec 2025; World Bank TAMP loan
+    vendors: [FAST Enterprises]
+    status:
+      sr: У изградњи; прва фаза (ПДВ, акцизе, порез на премије осигурања) очекује се у јануару 2027.
+      en: Being built; phase 1 (VAT, excise, insurance-premium tax) due Jan 2027
+    sources:
+      - https://www.paragraf.rs/dnevne-vesti/071226/071226-vest7.html
+
+  - id: efiskalizacija
+    name:
+      sr: еФискализација (СУФ и портал)
+      en: eFiskalizacija (SUF + portal)
+    owners: [purs]
+    audience: [G2B]
+    does:
+      sr: Прима сваки фискални рачун; управља фискалним уређајима и њиховим безбедносним елементима
+      en: Receives every fiscal receipt; manages fiscal devices and their security elements
+    built_by:
+      sr: Конзорцијум који предводи Телеком Србија (са Wireless Media, Omni Logika и другима); 1,15 млрд динара; једина понуда
+      en: Consortium led by Telekom Srbija (with Wireless Media, Omni Logika and others); RSD 1.15bn; single bid
+    vendors: [Telekom Srbija, Wireless Media, Omnilogika]
+    status:
+      sr: У раду од 2022.
+      en: Live since 2022
+    sources:
+      - https://www.danas.rs/ekonomija/telekomu-i-partnerima-posao-od-milijardu-dinara-u-poreskoj-upravi-srbije/
+
+  - id: seasonal-workers
+    name:
+      sr: Портал и апликација за сезонске раднике
+      en: Seasonal-worker portal + app
+    url: https://sezonskiradnici.gov.rs
+    owners: [purs]
+    audience: [G2B]
+    does:
+      sr: Пријава сезонских радника у пољопривреди и уплата доприноса
+      en: Registers seasonal farm workers and pays their contributions
+    built_by:
+      sr: НАЛЕД са Пореском управом; финансирао GIZ (2019)
+      en: NALED with the Tax Administration; GIZ-funded (2019)
+    vendors: [NALED]
+    status:
+      sr: У раду; око 100.000 радника
+      en: Live; about 100k workers
+    sources:
+      - https://n1info.rs/biznis/a473561-Mobilna-aplikacija-za-angazovanje-sezonskih-radnika-u-Srbiji/
+
+  - id: sef
+    name:
+      sr: СЕФ (систем електронских фактура)
+      en: SEF e-invoicing
+    url: https://efaktura.gov.rs
+    owners: [mof]
+    audience: [G2B, G2G]
+    does:
+      sr: Обавезне електронске фактуре (B2G и B2B); евидентирање ПДВ-а
+      en: Mandatory B2G/B2B e-invoices; VAT recording
+    built_by:
+      sr: Развијач није утврђен; тендер за подршку корисницима 224 милиона динара (2025)
+      en: Developer not found; user-support contract tendered for RSD 224m (2025)
+    status:
+      sr: У раду од 2022.
+      en: Live since 2022
+    sources:
+      - https://biznis.rs/preduzetnik/raspisan-tender-za-tehnicku-podrsku-korisnicima-sistema-e-faktura/
+
+  - id: eotpremnica
+    name:
+      sr: еОтпремница
+      en: eOtpremnica (e-dispatch notes)
+    url: https://eotpremnica.mfin.gov.rs
+    owners: [mof]
+    audience: [G2B, G2G]
+    does:
+      sr: Електронске отпремнице
+      en: Electronic delivery notes
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: Обавезна од 1. јануара 2026. (јавни сектор, акцизна роба)
+      en: Mandatory since 1 Jan 2026 (public sector, excise goods)
+    sources:
+      - https://n1info.rs/biznis/ministarstvo-sistem-e-otpremnica-stupio-na-snagu-obavezna-primena-od-1-januara/
+
+  - id: fmis
+    name:
+      sr: FMIS Управе за трезор
+      en: Treasury FMIS
+    owners: [trezor]
+    audience: [G2G]
+    does:
+      sr: Извршење буџета, плаћања, рачуноводство
+      en: Budget execution, payments, accounting
+    built_by:
+      sr: Hewlett-Packard, око 14 милиона евра (програм ЕУ)
+      en: Hewlett-Packard, about €14M (EU programme)
+    vendors: [Hewlett-Packard]
+    status:
+      sr: Није јасно да ли је још у употреби
+      en: Unclear whether still in use
+    confidence: partial
+    sources:
+      - https://mfin.gov.rs/en/archive/financial-management-information-system-introduced-2
+
+  - id: bis
+    name:
+      sr: БИС (припрема буџета)
+      en: BIS (budget preparation)
+    owners: [mof]
+    audience: [G2G]
+    does:
+      sr: Припрема буџета и програмског буџета
+      en: Budget and programme-budget preparation
+    built_by:
+      sr: .NET; тендером за одржавање из 2018. изворни код предат Министарству финансија
+      en: .NET; the 2018 maintenance tender transferred the source code to MoF
+    status:
+      sr: ⚠ У раду (податак из 2018)
+      en: ⚠ Live (2018 information)
+    sources:
+      - https://mfin.gov.rs/upload/media/sfimDA_6013f526e6b9e.pdf
+
+  - id: iskra
+    name:
+      sr: ИСКРА (централни обрачун зарада у јавном сектору)
+      en: ISKRA (central public-sector payroll)
+    owners: [mof, trezor]
+    audience: [G2G]
+    does:
+      sr: Обрачун и исплата плата у јавном сектору
+      en: Calculates and pays public-sector salaries
+    built_by:
+      sr: ⚠ Вероватно уговор из 2021. са Телеком Србија и Wireless Media (уз SAP, Atos и друге), 7,07 млрд динара
+      en: ⚠ Probably the 2021 Telekom Srbija + Wireless Media contract (with SAP, Atos and others), RSD 7.07bn
+    vendors_unconfirmed: [Telekom Srbija, Wireless Media, SAP, Eviden (Atos)]
+    status:
+      sr: У раду од 2022, уводи се постепено
+      en: Live since 2022, phased
+    confidence: partial
+    sources:
+      - https://n1info.rs/vesti/wireless-media-o-ugovoru-sa-ministarstvom-finansija/
+
+  - id: public-employee-register
+    name:
+      sr: Регистар запослених у јавном сектору
+      en: Register of public-sector employees
+    owners: [trezor]
+    audience: [G2G]
+    does:
+      sr: Запослени, изабрана и постављена лица код свих корисника јавних средстава
+      en: Employees and elected or appointed officials at every body paid from public funds
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду (уредба 6/2021)
+      en: Live (decree 6/2021)
+    confidence: partial
+    sources:
+      - https://www.pravniportal.com/?p=27784
+
+  - id: crf
+    name:
+      sr: Централни регистар фактура (ЦРФ)
+      en: Central Invoice Register (CRF)
+    owners: [trezor]
+    audience: [G2B, G2G]
+    does:
+      sr: Евидентира фактуре које дугују јавни субјекти; подаци стижу из СЕФ-а
+      en: Registers invoices owed by public bodies; fed from SEF
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: Нови правилник од 1. јула 2026.
+      en: New rulebook from 1 Jul 2026
+    sources:
+      - https://biznis.rs/vesti/srbija/od-1-jula-nova-pravila-u-sistemu-elektronskih-faktura/
+
+  - id: contract-monitoring
+    name:
+      sr: Платформа за праћење извршења уговора о јавним набавкама
+      en: Public-contract monitoring platform
+    owners: [mof]
+    audience: [G2G]
+    does:
+      sr: Праћење уговора после доделе; аналитика
+      en: Monitors public contracts after award; analytics
+    built_by:
+      sr: Тендер из 2022. (421 милион динара); изабрани понуђач није утврђен
+      en: Tendered 2022 (RSD 421m); winner not found
+    status:
+      sr: Није познато
+      en: Unknown
+    confidence: partial
+    sources:
+      - https://biznis.rs/vesti/ministarstvo-finansija-raspisalo-tender-za-novi-softver-za-pracenje-javnih-nabavki/
+
+  - id: ecarina
+    name:
+      sr: еЦарина (AIS, AES и систем царинских одлука)
+      en: eCarina (AIS / AES / customs decisions)
+    owners: [carina]
+    audience: [G2B]
+    does:
+      sr: Увозне и извозне декларације; царинске одлуке
+      en: Import and export declarations; customs decisions
+    built_by:
+      sr: Софтвер конзорцијум Comtrade (6 милиона евра); хардвер Seyfor; техничка помоћ EY; ИПА ЕУ
+      en: Software Comtrade consortium (€6M); hardware Seyfor; technical assistance EY; EU IPA
+    vendors: [Comtrade System Integration, Seyfor, EY]
+    status:
+      sr: ⚠ „Скоро завршен” (октобар 2024); почетак рада није потврђен
+      en: ⚠ "Almost complete" (Oct 2024); go-live not confirmed
+    sources:
+      - https://carina.rs/en/about-us/projects/international-projects/eCarina.html
+
+  - id: ncts
+    name:
+      sr: NCTS (транзит)
+      en: NCTS (transit)
+    owners: [carina]
+    audience: [G2B, G2G]
+    does:
+      sr: Транзитне декларације
+      en: Transit declarations
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: Фаза 6 (опт-ин) од 28. маја 2026.
+      en: Phase 6 (opt-in) since 28 May 2026
+    sources:
+      - https://www.carina.rs/upload/media/2026/5/27/69242/Почетак_примене_система_NCTS_фаза_6,_опт-ин.pdf
+
+  - id: itms
+    name:
+      sr: ITMS (управљање царинском тарифом)
+      en: ITMS (customs tariff management)
+    owners: [carina]
+    audience: [G2B, G2G]
+    does:
+      sr: TARIC, обрачун дажбина, квоте
+      en: TARIC, duty calculation, quotas
+    built_by:
+      sr: Финансира ЕУ, спроводи УНДП
+      en: EU-funded, implemented by UNDP
+    vendors: [UNDP]
+    status:
+      sr: У изградњи; рок јануар 2027.
+      en: Being built; due Jan 2027
+    sources:
+      - https://biznis.rs/vesti/uprava-carina-srbije-zapocela-proces-implementacije-integrisanog-sistema-upravljanja-tarifama/
+
+  - id: trade-single-window
+    name:
+      sr: Национални јединствени шалтер за трговину
+      en: National trade single window
+    url: https://njs.carina.rs
+    owners: [carina]
+    owner_note:
+      sr: набавку спровео МГСИ
+      en: procured by MoCTI
+    audience: [G2B, G2G]
+    does:
+      sr: Дозволе за увоз, извоз и транзит од око 10 агенција на једном месту
+      en: Import, export and transit permits from about 10 agencies
+    built_by:
+      sr: Конзорцијум Factory World Wide (БиХ), 5,22 милиона евра; Светска банка
+      en: Factory World Wide consortium (BiH), €5.22M; World Bank
+    vendors: [Factory World Wide]
+    status:
+      sr: Регистрација отворена 22. децембра; почетак рада 1. јануара 2027.
+      en: Registration opened 22 Dec; go-live 1 Jan 2027
+    sources:
+      - https://mgsi.gov.rs/sites/default/files/ser-wbttf-rfp-ncs-24-25_contract_award.pdf
+
+  - id: procurement-portal
+    name:
+      sr: Портал јавних набавки
+      en: Public Procurement Portal
+    url: https://jnportal.ujn.gov.rs
+    owners: [ujn]
+    audience: [G2B, G2G]
+    does:
+      sr: Целокупан поступак јавне набавке електронски
+      en: End-to-end e-procurement
+    built_by:
+      sr: Канцеларија и конзорцијум који предводи GIZ International Services; финансирала ЕУ
+      en: The Office + a GIZ International Services consortium; EU-funded
+    vendors: [GIZ International Services]
+    status:
+      sr: У раду од јула 2020.
+      en: Live since July 2020
+    sources:
+      - https://joinup.ec.europa.eu/sites/default/files/inline-files/NIFO_2024%20Supporting%20Document_Serbia_vFINAL.pdf

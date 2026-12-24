@@ -1,0 +1,85 @@
+# Tier 2: justice, executive side (ministry, prisons, notaries, legal database). Courts are tier 3. Schema: research/systems/README.md
+tier: 2
+order: 27
+as_of: 2026-12-22
+sector:
+  sr: Правосуђе, извршни део (министарство, заводи, јавни бележници)
+  en: Justice, executive side (ministry, prisons, notaries)
+
+systems:
+  - id: sapa
+    name:
+      sr: САПА / eDocumentus (заводи за извршење кривичних санкција)
+      en: SAPA / eDocumentus (prisons)
+    owners: [uiks]
+    audience: [G2G]
+    does:
+      sr: Евиденција осуђених, безбедност, третман, здравље; 21 завод
+      en: Prisoner records, security, treatment, health; 21 prisons
+    built_by:
+      sr: Prozone IT Solutions (Нови Сад); финансирала ЕУ
+      en: Prozone IT Solutions (Novi Sad); EU-funded
+    vendors: [Prozone IT Solutions]
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://mpravde.gov.rs/storage/downloads/01KEH1J1Y3WNA55CYE0RYA27TT.pdf
+
+  - id: moj-registers
+    name:
+      sr: Регистри и пратећи системи Министарства правде
+      en: Ministry of Justice registers and back office
+    owners: [mpravde]
+    audience: [G2G]
+    does:
+      sr: Правосудни регистри, надзор над правосудним професијама, судске таксе (ProNep, eZIO, LURIS)
+      en: Justice registers, supervision of legal professions, court fees (ProNep, eZIO, LURIS)
+    built_by:
+      sr: Axians (регистри, надзор); Eviden (сервери, одржавање апликација, мониторинг); Saga (контрола привилегованог приступа); уговори из 2025.
+      en: Axians (registers, supervision); Eviden (servers, app maintenance, monitoring); Saga (privileged-access control); 2025 contracts
+    vendors: [Axians Serbia, Eviden (Atos), Saga]
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://mpravde.gov.rs/storage/downloads/01KGPY3D32V1Y72TXBGFGNAQKY.pdf
+
+  - id: notaries
+    name:
+      sr: Апликације за јавне бележнике
+      en: Notaries' applications
+    owners: [mpravde, notary-chamber]
+    audience: [G2B]
+    does:
+      sr: „Промет непокретности” — електронско достављање уговора катастру и Пореској управи; „еНотар”
+      en: Promet nepokretnosti — e-delivery of property contracts to the cadastre and tax office; eNotar
+    built_by:
+      sr: „Промет непокретности” урадило Министарство правде; за еНотар се наводе Пошта и Комора (босански извор)
+      en: Promet nepokretnosti built by the Ministry of Justice; eNotar reportedly by the Post and the Chamber (Bosnian source)
+    status:
+      sr: Није јасно
+      en: Unclear
+    confidence: partial
+    sources:
+      - https://www.pravniportal.com/?p=19108
+      - https://www.paragraf.ba/dnevne-vijesti/15022023/15022023-vijest2.html
+
+  - id: legal-database
+    name:
+      sr: Правно-информациони систем
+      en: Legal information system (official legislation database)
+    url: https://www.pravno-informacioni-sistem.rs
+    owners: [glasnik]
+    audience: [G2C]
+    does:
+      sr: Службена база прописа; полазна тачка за европски идентификатор прописа (ELI)
+      en: Official database of legislation; the European Legislation Identifier entry point
+    built_by:
+      sr: ⚠ Службени гласник
+      en: ⚠ Službeni glasnik
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://eur-lex.europa.eu/eli-register/serbia.html

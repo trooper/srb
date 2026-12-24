@@ -1,0 +1,88 @@
+# Tier 2, low priority: culture. Mostly licensed vendor platforms. Schema: research/systems/README.md
+tier: 2
+order: 40
+as_of: 2026-12-22
+sector:
+  sr: Култура (низак приоритет)
+  en: Culture (low priority)
+note:
+  sr: Углавном лиценциране платформе добављача; нема разлога да их служба поново гради.
+  en: Mostly licensed vendor platforms; no reason for the department to rebuild them.
+
+systems:
+  - id: cobiss
+    name:
+      sr: COBISS.SR
+      en: COBISS.SR
+    url: https://sr.cobiss.net
+    owners: [national-library]
+    audience: [G2C, G2G]
+    does:
+      sr: Заједнички каталог за више од 241 библиотеке
+      en: Shared catalogue for 241+ libraries
+    built_by:
+      sr: IZUM Марибор (Словенија), лиценца. Задржати постојеће
+      en: IZUM Maribor (Slovenia), licensed. Keep as is
+    vendors: [IZUM]
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://nb.rs/wp-content/uploads/2021/08/Licenca-za-katalogizaciju-konkursna-dokumentacija.pdf
+
+  - id: digitalna-nbs
+    name:
+      sr: Дигитална Народна библиотека Србије
+      en: Digital National Library of Serbia
+    url: https://digitalna.nb.rs
+    owners: [national-library]
+    audience: [G2C]
+    does:
+      sr: Дигитализоване збирке
+      en: Digitised collections
+    built_by:
+      sr: ⚠ Математички институт САНУ као технички партнер
+      en: ⚠ Mathematical Institute SANU as technical partner
+    status:
+      sr: У раду (поново покренута 2022)
+      en: Live (relaunched 2022)
+    sources:
+      - https://digitalna.nb.rs
+
+  - id: kultura-rs
+    name:
+      sr: Портал kultura.rs
+      en: kultura.rs portal
+    url: https://kultura.rs
+    owners: [moc]
+    audience: [G2C]
+    does:
+      sr: Претрага архива, музеја, споменика и старих књига на једном месту
+      en: Search across archives, museums, monuments and rare books
+    built_by:
+      sr: Извођач није наведен; „стратешка подршка” Microsoft Србија
+      en: Builder not named; "strategic support" from Microsoft Serbia
+    status:
+      sr: Покренут 2019; стање није познато
+      en: Launched 2019; status unknown
+    confidence: partial
+    sources:
+      - https://www.kurir.rs/vesti/drustvo/3257725/kultura-u-srbiji-se-digitalizovala-evo-kako-da-jednim-klikom-odete-u-muzej-galeriju-ili-u-manastir-foto
+
+  - id: heritage-register
+    name:
+      sr: Централни регистар непокретних културних добара
+      en: Central register of immovable cultural property
+    owners: [heritage-institute]
+    audience: [G2G, G2C]
+    does:
+      sr: Законом прописан регистар споменика; око 2.500 споменика дигитализовано (подаци из 2019)
+      en: Statutory register of monuments; about 2,500 digitised (2019 figure)
+    built_by:
+      sr: Није утврђено
+      en: Unknown
+    status:
+      sr: Постоји по закону
+      en: Exists in law
+    sources:
+      - https://otvoreniparlament.rs/uploads/akta/Zakon%20o%20kulturnom%20nasle%C4%91u.pdf

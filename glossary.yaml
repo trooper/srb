@@ -1,0 +1,111 @@
+# Bilingual glossary: one entry per term. glossary.md is generated from this file.
+#
+#   sr    the term in Cyrillic (master; Latin is generated)
+#   en    the English term we use in English documents
+#   code  identifier to use in code, when the term reaches code (optional)
+#   note  usage note or legal source (optional, English)
+#
+# Rule for code: keep a Serbian legal identifier that has no exact English equivalent
+# (jmbg, pib) instead of inventing an English one. See decisions/0001.
+
+# --- state organisation
+- sr: државна управа
+  en: state administration
+- sr: орган државне управе
+  en: state administration body
+  note: Ministries, bodies within ministries and special organisations (Zakon o državnoj upravi). Created by law.
+- sr: орган управе у саставу министарства
+  en: body within a ministry
+  note: An uprava, inspektorat or direkcija. Created by law; cannot adopt regulations.
+- sr: посебна организација
+  en: special organisation
+  note: Secretariats and institutes (sekretarijat, zavod), e.g. Republički zavod za statistiku.
+- sr: служба Владе
+  en: government service
+  note: Created by government decree, not by law. ITE's legal form (Sl. glasnik RS 73/2017).
+- sr: јавна агенција
+  en: public agency
+- sr: јавно предузеће
+  en: public enterprise
+- sr: јединица локалне самоуправе
+  en: local government (unit of local self-government)
+- sr: закон
+  en: law
+- sr: уредба
+  en: decree
+  note: A regulation adopted by the government.
+- sr: правилник
+  en: rulebook
+  note: A regulation adopted by a minister or body.
+- sr: Државна ревизорска институција (ДРИ)
+  en: State Audit Institution (DRI)
+
+# --- e-government
+- sr: електронска управа
+  en: e-government
+- sr: е-услуга
+  en: e-service
+- sr: управни поступак
+  en: administrative procedure
+- sr: по службеној дужности
+  en: ex officio
+  note: The authority obtains the data itself (what eZUP does) instead of asking the citizen.
+- sr: Сервисна магистрала органа
+  en: Government Service Bus
+- sr: еСандуче
+  en: eInbox
+  note: The official electronic mailbox on eUprava.
+- sr: квалификовани електронски потпис
+  en: qualified electronic signature
+- sr: електронски печат
+  en: electronic seal
+- sr: такса
+  en: administrative fee
+- sr: уверење
+  en: certificate
+- sr: извод
+  en: extract (from a register)
+- sr: регистар
+  en: register
+- sr: матичне књиге
+  en: civil registry books
+  note: Registers of births, marriages and deaths.
+- sr: бирачки списак
+  en: voter roll
+- sr: катастар непокретности
+  en: real-estate cadastre
+
+# --- identifiers that reach code
+- sr: јединствени матични број грађана (ЈМБГ)
+  en: unique master citizen number (JMBG)
+  code: jmbg
+- sr: порески идентификациони број (ПИБ)
+  en: tax identification number (PIB)
+  code: pib
+- sr: матични број правног лица
+  en: company registration number
+  code: maticniBroj
+- sr: лични број осигураника (ЛБО)
+  en: insured person's number (LBO)
+  code: lbo
+- sr: јединствени образовни број (ЈОБ)
+  en: unique education number (JOB)
+  code: jedinstveniObrazovniBroj
+  note: Spelled out in code, because `job` reads as the English word.
+
+# --- procurement and technology
+- sr: добављач
+  en: vendor
+- sr: зависност од добављача
+  en: vendor lock-in
+- sr: изворни код
+  en: source code
+- sr: јавна набавка
+  en: public procurement
+- sr: дата центар
+  en: data centre
+- sr: облак
+  en: cloud
+- sr: поглавље 23
+  en: Chapter 23
+  note: The EU accession chapter on the judiciary and fundamental rights.

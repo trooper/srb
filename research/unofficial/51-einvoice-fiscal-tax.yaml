@@ -1,0 +1,157 @@
+# E-invoices, fiscal receipts, tax and payments. Schema: research/unofficial/README.md
+order: 51
+as_of: 2026-12-23
+category:
+  sr: Е-фактуре, фискални рачуни, порези и плаћања
+  en: E-invoices, fiscal receipts, tax and payments
+
+projects:
+  - id: sef-clients
+    name:
+      sr: Клијенти за СЕФ
+      en: SEF clients
+    url: https://github.com/it-delmax/laravel-efaktura
+    made_by: it-delmax, boroworx, foreach-rs, SergeiPatiakin, urosevic
+    maker_kind: individual
+    kind: library
+    does:
+      sr: Клијенти за API, генератори UBL 2.1, десктоп апликација за прихватање и одбијање улазних фактура, провера сандучета
+      en: API clients, UBL 2.1 writers, a desktop app to accept or reject purchase invoices, an inbox checker
+    relation: complements
+    relates_to: [sef]
+    open_source:
+      repo: https://github.com/it-delmax/laravel-efaktura
+      license: MIT, GPL-3.0
+    active: true
+    status:
+      sr: Активни у 2026; ne-faktura и urosevic неактивни од 2023.
+      en: Active in 2026; ne-faktura and urosevic inactive since 2023
+    sources:
+      - https://github.com/it-delmax/laravel-efaktura
+      - https://github.com/boroworx/efaktura-js
+      - https://github.com/foreach-rs/eFaktura
+      - https://github.com/SergeiPatiakin/ne-faktura
+      - https://github.com/urosevic/efaktura
+
+  - id: fiscal-receipt-parsers
+    name:
+      sr: Парсери фискалних рачуна
+      en: Fiscal-receipt parsers
+    url: https://github.com/turanjanin/serbian-fiscal-receipts-parser
+    made_by: turanjanin, Innovigo, nikolamilenkovic, dusan0403
+    maker_kind: individual
+    kind: library
+    does:
+      sr: Претварају QR линк или текст фискалног рачуна у JSON, читањем странице TaxCore или њеног JSON излаза
+      en: Turn the receipt QR link or receipt text into JSON by scraping the TaxCore page or calling its JSON endpoint
+    relation: uses-data
+    relates_to: [efiskalizacija]
+    open_source:
+      repo: https://github.com/turanjanin/serbian-fiscal-receipts-parser
+      license: MIT
+    active: true
+    status:
+      sr: Измене децембар, март и јануар 2026; nikolamilenkovic јул 2024.
+      en: Changes Dec, Mar and Jan 2026; nikolamilenkovic July 2024
+    sources:
+      - https://github.com/turanjanin/serbian-fiscal-receipts-parser
+      - https://github.com/Innovigo/sr-invoice-parser
+      - https://github.com/nikolamilenkovic/serbian-fiscal-bill-parser
+      - https://github.com/dusan0403/fiskalni-racun
+
+  - id: receipt-apps
+    name:
+      sr: Апликације за праћење потрошње из рачуна (Штедњак, Rachunator, ReceiptStorm, sitnis)
+      en: Receipt-scanning spending apps (Štednjak, Rachunator, ReceiptStorm, sitnis)
+    url: https://stednjak.rs
+    made_by: {sr: "LambdaWorks, dusnm и други", en: "LambdaWorks, dusnm and others"}
+    maker_kind: company
+    kind: app
+    does:
+      sr: Праћење потрошње из фискалних рачуна; Штедњак води заједничку базу цена коју пуне корисници скенирањем бар-кодова
+      en: Track spending from fiscal receipts; Štednjak keeps a shared price database fed by users' barcode scans
+    relation: uses-data
+    relates_to: [efiskalizacija]
+    open_source:
+      repo: https://github.com/dusnm/sitnis
+      license: {sr: MIT (само sitnis), en: MIT (sitnis only)}
+    active: true
+    status:
+      sr: Активне у 2026; Штедњак бесплатан
+      en: Active in 2026; Štednjak is free
+    sources:
+      - https://stednjak.rs
+      - https://github.com/dusnm/sitnis
+
+  - id: tax-calculator
+    name:
+      sr: Калкулатор пореза
+      en: Kalkulator poreza (tax calculator)
+    url: https://kalkulator-poreza.trosko.app
+    made_by: turanjanin
+    maker_kind: individual
+    kind: platform
+    does:
+      sr: Нето од бруто зараде за фриленсере, паушалце, запослене и једночлана друштва
+      en: Net pay from gross for freelancers, flat-rate entrepreneurs, employees and single-person companies
+    relation: fills-gap
+    relates_to: [eporezi]
+    open_source:
+      repo: https://github.com/turanjanin/kalkulator-poreza
+      license: MIT
+    active: true
+    status:
+      sr: Последња измена 20. јануара 2026.
+      en: Last change 20 Jan 2026
+    sources:
+      - https://github.com/turanjanin/kalkulator-poreza
+
+  - id: other-tax-tools
+    name:
+      sr: Остали порески алати за предузетнике
+      en: Other tax tools for entrepreneurs
+    url: https://github.com/dsoloview/PreduzetnikHelper
+    made_by: nikolchaa, ak800i, dsoloview
+    maker_kind: individual
+    kind: tool
+    does:
+      sr: Калкулатор за фриленсере (модел А/Б); XML за образац ПП-ОПО за дивиденде; фактурисање за паушалце, КПО књига и праћење лимита прихода
+      en: Freelancer Model A/B calculator; XML for the PP-OPO dividend form; flat-rate invoicing, KPO book and income-limit tracking
+    relation: complements
+    relates_to: [eporezi]
+    open_source:
+      repo: https://github.com/dsoloview/PreduzetnikHelper
+      license: MIT
+    active: true
+    status:
+      sr: Измене октобар 2026, јун 2025. и октобар 2026.
+      en: Changes Oct 2026, June 2025 and Oct 2026
+    sources:
+      - https://github.com/nikolchaa/freelancer-tax-calculator
+      - https://github.com/ak800i/dividende-pp-opo-xml-generator
+      - https://github.com/dsoloview/PreduzetnikHelper
+
+  - id: ips-jmbg-libraries
+    name:
+      sr: Библиотеке за IPS QR код и ЈМБГ
+      en: IPS QR and JMBG libraries
+    url: https://github.com/dapp-pulse/nbs-ips-qr
+    made_by: dapp-pulse, dusnm, jmbg-labs
+    maker_kind: individual
+    kind: library
+    does:
+      sr: Генерисање QR кодова за плаћање по стандарду НБС IPS; провера ЈМБГ-а
+      en: Generate NBS IPS payment QR codes; validate JMBG
+    relation: complements
+    relates_to: [ips]
+    open_source:
+      repo: https://github.com/dapp-pulse/nbs-ips-qr
+      license: Apache-2.0, GPL-3.0, MIT
+    active: true
+    status:
+      sr: Активне у 2026.
+      en: Active in 2026
+    sources:
+      - https://github.com/dapp-pulse/nbs-ips-qr
+      - https://github.com/dusnm/nbs-ips-qr
+      - https://github.com/jmbg-labs

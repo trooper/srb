@@ -1,0 +1,112 @@
+# Tier 2: education. Schema: research/systems/README.md
+tier: 2
+order: 26
+as_of: 2026-12-22
+sector:
+  sr: Образовање
+  en: Education
+
+systems:
+  - id: jisp
+    name:
+      sr: ЈИСП (Јединствени информациони систем просвете)
+      en: JISP (unified education information system)
+    owners: [mp]
+    owner_note:
+      sr: техничка подршка ИТЕ по закону
+      en: ITE technical support by law
+    audience: [G2G]
+    does:
+      sr: Регистри установа, ученика и запослених; јединствени образовни број; обухвата и високо образовање
+      en: Registers of institutions, pupils and staff; unique education number; covers higher education
+    built_by:
+      sr: Није утврђено (тендери Министарства из 2018, добитници непознати)
+      en: Unknown (2018 ministry tenders, winners not found)
+    status:
+      sr: У раду од 2020.
+      en: Live since 2020
+    sources:
+      - https://www.danas.rs/vesti/drustvo/pusten-u-rad-jedinstveni-informacioni-sistem-prosvete-srbije/
+      - https://www.pravniportal.com/jedinstveni-informacioni-sistem-u-prosveti/
+
+  - id: esdnevnik
+    name:
+      sr: есДневник и „Мој есДневник”
+      en: esDnevnik / Moj esDnevnik
+    url: https://moj.esdnevnik.rs
+    owners: [mp]
+    audience: [G2G, G2C]
+    does:
+      sr: Електронски дневник и портал за родитеље
+      en: Electronic class register and parents' portal
+    built_by:
+      sr: Tesla (Загреб) и две фирме Телекома Србија, тендер од 1,6 милиона евра (2018)
+      en: Tesla (Zagreb) + two Telekom Srbija companies, €1.6M tender (2018)
+    vendors: [Tesla (Zagreb), Telekom Srbija]
+    status:
+      sr: Неовлашћен приступ налозима наставника; ван функције 3–7. децембра; еИД сада обавезан за наставнике; портал за родитеље и даље ван функције 8. децембра
+      en: Teacher accounts breached; down 3–7 Dec; eID now mandatory for teachers; parent portal still down on 8 Dec
+    sources:
+      - https://www.novosti.rs/drustvo/vesti/1678752/oglasilo-ministarstvo-prosvete-esdnevnik-ponovo-radi-ali-sve
+      - https://www.danas.rs/drustvo/krik-na-tenderu-za-elektronske-dnevnike-mogla-da-podei-sam-jedna-firma/
+
+  - id: moja-srednja-skola
+    name:
+      sr: „Моја средња школа” и еУпис
+      en: Moja srednja škola + eUpis
+    url: https://mojasrednjaskola.gov.rs
+    owners: [mp, ite]
+    audience: [G2C]
+    does:
+      sr: Пријава и резултати завршног испита, листа жеља, електронски упис
+      en: Final-exam registration and results, school choice, e-enrolment
+    built_by:
+      sr: ИТЕ је оператер
+      en: ITE operates it
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://www.021.rs/info/srbija/446174/upis-djaka-u-srednje-skole-elektronski-na-portalu-moja-srednja-skola
+      - https://n1info.rs/vesti/a498140-Elektronski-upis-i-u-srednjim-skolama/
+
+  - id: national-exams
+    name:
+      sr: Софтвер за националне испите
+      en: National exam software
+    owners: [mp, zvkov]
+    audience: [G2G]
+    does:
+      sr: Бодовање завршног испита; државна матура
+      en: Final-exam scoring; state matura
+    built_by:
+      sr: Није утврђено
+      en: Unknown
+    status:
+      sr: Државна матура одложена; према писању медија софтвер није спреман
+      en: State matura postponed; the press says the software isn't ready
+    sources:
+      - https://www.021.rs/info/srbija/396439/odlaze-se-drzavna-matura-za-2029-godinu-nedostaju-zbirke-novac-softver
+
+  - id: moja-skola
+    name:
+      sr: „Моја школа” (настава на даљину)
+      en: Moja škola (distance learning)
+    url: https://mojaskola.gov.rs
+    owners: [mp]
+    owner_note:
+      sr: са РТС-ом
+      en: with RTS
+    audience: [G2C]
+    does:
+      sr: ТВ и онлајн часови из времена пандемије
+      en: COVID-era TV and online lessons
+    built_by:
+      sr: "—"
+      en: "—"
+    status:
+      sr: Покренуто 2020; стање у 2026. није познато
+      en: Launched 2020; 2026 status unknown
+    confidence: partial
+    sources:
+      - https://www.021.rs/info/srbija/236834/pocinje-nastava-na-daljinu

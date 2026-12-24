@@ -1,0 +1,197 @@
+# Tier 2: identity, civil registers, interior, foreign affairs, civil service. Schema: research/systems/README.md
+tier: 2
+order: 20
+as_of: 2026-12-22
+sector:
+  sr: Идентитет, матичне евиденције, унутрашњи и спољни послови, државна служба
+  en: Identity, civil registers, interior, foreign affairs, civil service
+
+systems:
+  - id: population-register
+    name:
+      sr: Централни регистар становништва
+      en: Central Population Register
+    owners: [mduls]
+    owner_note:
+      sr: техничка подршка ИТЕ
+      en: ITE technical support
+    audience: [G2G]
+    does:
+      sr: Обједињује 13 база података пет институција
+      en: Merges 13 databases from 5 institutions
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду; смештен у Државном дата центру
+      en: Live; hosted in the State Data Centre
+    sources:
+      - https://n1info.rs/vesti/svi-licni-podaci-gradjana-na-jednom-mestu-kako-funkcionise-centralni-registar/
+
+  - id: civil-registry
+    name:
+      sr: Регистар матичних књига
+      en: Civil registry books (births, marriages, deaths)
+    owners: [mduls]
+    audience: [G2G, G2C]
+    does:
+      sr: Електронске матичне књиге; бесплатни изводи стижу у еСандуче
+      en: Electronic civil-registry books; free e-extracts delivered to the e-inbox
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://www.paragraf.rs/propisi_download/zakon_o_maticnim_knjigama.pdf
+
+  - id: eid-card
+    name:
+      sr: Лична карта са чипом и сертификационо тело МУП-а
+      en: eID card + MUP certification authority
+    url: https://ca.mup.gov.rs
+    owners: [mup]
+    audience: [G2C]
+    does:
+      sr: Лична карта са квалификованим електронским сертификатима
+      en: Chip ID card with qualified certificates
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://crl.mup.gov.rs/eng.html
+
+  - id: mup-eservices
+    name:
+      sr: Е-услуге МУП-а
+      en: MUP e-services
+    owners: [mup, ite]
+    audience: [G2C]
+    does:
+      sr: Заказивање за личну карту и пасош, продужење регистрације возила, замена возачке дозволе; четири нове услуге за боравак (18. новембра 2026)
+      en: Booking for ID and passport, vehicle-registration renewal, driving-licence replacement; four new residence services (18 Nov 2026)
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: Делимично поново у функцији
+      en: Partly restored
+    sources:
+      - https://www.paragraf.rs/dnevne-vesti/201126/201126-vest13.html
+
+  - id: axian
+    name:
+      sr: AXIAN (ауто-школе)
+      en: AXIAN (driving schools)
+    owners: [mup]
+    audience: [G2B]
+    does:
+      sr: Обука и испити кандидата за возаче; пријава преко еУправе
+      en: Driving-school candidates' training and exams; uses eUprava login
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: "**Ван функције од 10. децембра, и даље 18. децембра**; стоји рад преко 800 ауто-школа"
+      en: "**Down since 10 Dec, still down on 18 Dec**; more than 800 driving schools halted"
+    sources:
+      - https://vreme.com/en/drustvo/auto-skola-casovi-otkazivanje-euprava/
+
+  - id: foreigner-registration
+    name:
+      sr: Пријава боравка странаца
+      en: Foreigner registration
+    owners: [mup]
+    audience: [G2C, G2B]
+    does:
+      sr: Пријава странаца у року од 24 сата
+      en: Registration of foreigners within 24 hours
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://www.021.rs/story/Info/Srbija/424172
+
+  - id: criminal-records
+    name:
+      sr: Казнена евиденција и уверење о неосуђиваности
+      en: Criminal records / non-conviction certificate
+    owners: [mup]
+    audience: [G2C, G2G]
+    does:
+      sr: Електронски захтев за уверење о неосуђиваности; податке користе и судови
+      en: E-request for a non-conviction certificate; data also used by courts
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду
+      en: Live
+    sources:
+      - https://dri.rs/storage/newaudits/2022-1-SV%20Informacioni%20sistemi%20u%20pravosudju.pdf
+      - https://www.novosti.rs/drustvo/vesti/901860/klik-uverenje-neosudjivanosti
+
+  - id: safe-city
+    name:
+      sr: Видео-надзор „Безбедан град” (Safe City)
+      en: Safe City cameras
+    owners: [mup]
+    audience: [G2G]
+    does:
+      sr: Huawei камере са препознавањем лица
+      en: Huawei cameras with face recognition
+    built_by:
+      sr: Huawei (споразум из 2017; уговори поверљиви)
+      en: Huawei (2017 agreement; contracts classified)
+    vendors: [Huawei]
+    status:
+      sr: Стање у 2025–26. није пронађено
+      en: 2025–26 status not found
+    confidence: partial
+    sources:
+      - https://www.slobodnaevropa.org/a/kamere-huawei-srbija-beogra-policija/31465283.html
+
+  - id: evisa
+    name:
+      sr: еВиза и визни информациони систем
+      en: eVisa + Visa Information System
+    url: https://welcometoserbia.gov.rs
+    owners: [msp]
+    audience: [G2C]
+    does:
+      sr: Електронска виза типа C за држављане 46 земаља (од јуна 2025)
+      en: Type C e-visa for 46 countries (since June 2025)
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: Визни систем поново у функцији од 19. децембра
+      en: Visa system restored 19 Dec
+    sources:
+      - https://www.srbija.gov.rs/vest/en/251083
+
+  - id: hr-register
+    name:
+      sr: Централна кадровска евиденција
+      en: Central HR register of civil servants
+    url: https://suk.gov.rs
+    owners: [suk]
+    audience: [G2G]
+    does:
+      sr: Централна евиденција о државним службеницима
+      en: Central HR record of civil servants
+    built_by:
+      sr: Није утврђено
+      en: Not found
+    status:
+      sr: У раду (уредба 3/2024)
+      en: Live (decree 3/2024)
+    sources:
+      - https://www.pravniportal.com/?p=37653

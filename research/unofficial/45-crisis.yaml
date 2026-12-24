@@ -1,0 +1,30 @@
+# Crisis response tools, past and present. Schema: research/unofficial/README.md
+order: 45
+as_of: 2026-12-23
+category:
+  sr: Кризне ситуације
+  en: Crisis response
+note:
+  sr: Грађански кризни алати за ковид нису пронађени; постоје само званични covid19.data.gov.rs и неколико копија података на GitHub-у (видети „Поновна употреба отворених података”).
+  en: No citizen COVID crisis tools were found, only the official covid19.data.gov.rs and a few copies of its data on GitHub (see "Open data reuse").
+
+projects:
+  - id: poplave-nestali-2014
+    name:
+      sr: Poplave.rs и Nestali.rs (поплаве 2014)
+      en: Poplave.rs and Nestali.rs (2014 floods)
+    made_by: {sr: "Волонтери — новинари, блогери и ИТ стручњаци", en: "Volunteers: journalists, bloggers and IT people"}
+    maker_kind: community
+    kind: platform
+    does:
+      sr: Проверене информације о поплавама на Ushahidi мапи; 270 пријава несталих за 24 сата; замењивали су сектор за ванредне ситуације МУП-а
+      en: Verified flood information on an Ushahidi crowdmap; 270 missing-person reports in 24 hours; stood in for MUP's emergency-management sector
+    relation: fills-gap
+    open_source:
+      license: {sr: на основи Ushahidi, en: built on Ushahidi}
+    active: false
+    status:
+      sr: Неактивно; домен poplave.rs сада користи неко други, nestali.rs не ради
+      en: Inactive; the poplave.rs domain has been reused, nestali.rs is dead
+    sources:
+      - globalvoices.org, 19. 5. 2014.

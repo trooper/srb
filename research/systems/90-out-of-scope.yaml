@@ -1,0 +1,97 @@
+# Out of scope: independent bodies and state-owned companies. `note` says why. Schema: research/systems/README.md
+tier: out
+order: 90
+as_of: 2026-12-22
+sector:
+  sr: Независна тела и државна предузећа
+  en: Independent bodies and state-owned companies
+
+systems:
+  - id: ips
+    name:
+      sr: ИПС инстант плаћања
+      en: IPS instant payments
+    url: https://ips.nbs.rs
+    owners: [nbs]
+    does:
+      sr: Инстант плаћања и IPS QR код
+      en: Instant payments and IPS QR
+    note:
+      sr: Централна банка, независна по Уставу
+      en: Central bank, independent under the Constitution
+    sources:
+      - https://ips.nbs.rs/en
+
+  - id: national-cert
+    name:
+      sr: Национални CERT
+      en: National CERT
+    url: https://www.cert.rs
+    owners: [ratel]
+    does:
+      sr: Одговор на инциденте на националном нивоу; регистар посебних CERT-ова
+      en: National incident response; register of special CERTs
+    note:
+      sr: Независан регулатор; пандан служби је CERT републичких органа (ниво 1)
+      en: Independent regulator; the department's counterpart is the Government CERT (tier 1)
+    sources:
+      - https://ratel.rs/en/page/national-cert
+
+  - id: khov-portal
+    name:
+      sr: Портал Комисије за хартије од вредности
+      en: Securities Commission filing portal
+    owners: [khov]
+    does:
+      sr: Електронско извештавање (на пример ревизора)
+      en: Electronic reporting (for example by auditors)
+    note:
+      sr: Независан регулатор
+      en: Independent regulator
+    sources:
+      - https://www.pravniportal.com/?p=30557
+
+  - id: tolling
+    name:
+      sr: Електронска наплата путарине (ТАГ, Toll4All)
+      en: E-tolling (TAG, Toll4All)
+    url: https://www.putevi-srbije.rs
+    owners: [putevi]
+    does:
+      sr: Наплата путарине; планирана наплата без рампи
+      en: Toll collection; barrier-free tolling planned
+    note:
+      sr: Државно предузеће са сопственим буџетом
+      en: State-owned company with its own budget
+    sources:
+      - https://biznis.rs/vesti/putevi-srbije-odlozena-obaveza-koriscenja-tag-uredjaja-za-kamione-za-1-april-2026/
+
+  - id: epostar
+    name:
+      sr: еПоштар
+      en: ePoštar
+    url: https://www.posta.rs
+    owners: [posta]
+    does:
+      sr: Доставља рачуне у еСандуче на еУправи
+      en: Delivers bills to the eUprava e-inbox
+    note:
+      sr: Државно предузеће; повезује се са еСандучетом
+      en: State-owned company; integrates with eSanduče
+    sources:
+      - https://www.021.rs/info/srbija/445565/posta-pokrenula-novu-uslugu-epostar
+
+  - id: eps-ebill
+    name:
+      sr: Електронски рачун ЕПС-а
+      en: EPS e-bill
+    url: https://www.eps.rs
+    owners: [eps]
+    does:
+      sr: Електронски рачуни и плаћање
+      en: E-bills and payment
+    note:
+      sr: Државно предузеће
+      en: State-owned company
+    sources:
+      - https://www.eps.rs/eng/vesti/Pages/e-racun-gradjani.aspx
